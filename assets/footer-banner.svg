@@ -1,60 +1,93 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" width="1280" height="260" role="img" aria-labelledby="title desc">
-  <title>To be continued — build local, think global</title>
-  <desc>Manga end-card footer with halftone dots, speed lines, a red TO BE CONTINUED block, a red sun, and an ink stamp.</desc>
+  <title id="title">To be continued — build local, think global</title>
+  <desc id="desc">Dark anime end-card footer with halftone dots, animated speed lines, a glowing crimson TO BE CONTINUED block, and an ink stamp.</desc>
 
   <defs>
-    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.7" fill="#151515" opacity="0.2"/>
+    <linearGradient id="footer-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080f"/>
+      <stop offset="60%" stop-color="#0d101d"/>
+      <stop offset="100%" stop-color="#170a13"/>
+    </linearGradient>
+
+    <linearGradient id="footer-sun" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2a4b"/>
+      <stop offset="100%" stop-color="#8f0d1f"/>
+    </linearGradient>
+
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#ff2a4b" opacity="0.14"/>
     </pattern>
+
     <pattern id="dots-dense" width="9" height="9" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.4" fill="#151515" opacity="0.28"/>
+      <circle cx="1.5" cy="1.5" r="1.4" fill="#07080f" opacity="0.38"/>
     </pattern>
+
     <clipPath id="frame-clip">
-      <rect x="12" y="12" width="1256" height="236" rx="3"/>
+      <rect x="12" y="12" width="1256" height="236" rx="6"/>
     </clipPath>
+
     <clipPath id="sun-clip">
       <circle cx="1088" cy="120" r="92"/>
     </clipPath>
+
+    <style>
+      @keyframes dashFlow {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: -100; }
+      }
+      @keyframes pulseCard {
+        0%, 100% { opacity: 0.92; }
+        50% { opacity: 1; }
+      }
+      .footer-speed {
+        stroke-dasharray: 24 12;
+        animation: dashFlow 2.6s linear infinite;
+      }
+      .end-card {
+        animation: pulseCard 3s ease-in-out infinite;
+      }
+    </style>
   </defs>
 
   <g clip-path="url(#frame-clip)">
-    <rect width="1280" height="260" fill="#f3eddf"/>
+    <rect width="1280" height="260" fill="url(#footer-bg)"/>
     <rect width="1280" height="260" fill="url(#dots)"/>
 
     <!-- Speed lines -->
-    <g stroke="#151515" stroke-width="2" opacity="0.12">
+    <g stroke="#ff2a4b" stroke-width="1.8" opacity="0.22" class="footer-speed">
       <path d="M1280 12 840 248M1280 48 900 260M1280 84 960 260M1280 120 1020 260M1280 156 1080 260M1280 192 1140 260M1280 228 1200 260"/>
     </g>
 
-    <!-- Red sun + halftone -->
-    <circle cx="1088" cy="120" r="92" fill="#d21f2b"/>
+    <!-- Crimson sun + halftone -->
+    <circle cx="1088" cy="120" r="92" fill="url(#footer-sun)"/>
     <g clip-path="url(#sun-clip)">
-      <rect x="996" y="28" width="184" height="184" fill="url(#dots-dense)" opacity="0.5"/>
+      <rect x="996" y="28" width="184" height="184" fill="url(#dots-dense)" opacity="0.58"/>
     </g>
-    <circle cx="1088" cy="120" r="92" fill="none" stroke="#151515" stroke-width="6"/>
+    <circle cx="1088" cy="120" r="92" fill="none" stroke="#07080f" stroke-width="5"/>
+    <circle cx="1088" cy="120" r="96" fill="none" stroke="#ff2a4b" stroke-width="1.8" opacity="0.6"/>
 
     <!-- End-card block -->
-    <g transform="rotate(-1.2 62 66)">
-      <rect x="58" y="52" width="700" height="64" fill="#151515"/>
-      <rect x="52" y="46" width="700" height="64" fill="#d21f2b" stroke="#151515" stroke-width="5"/>
-      <text x="78" y="88" fill="#fffdf6" font-family="'Arial Black', Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="1">TO BE CONTINUED...</text>
+    <g transform="rotate(-1.2 62 66)" class="end-card">
+      <rect x="58" y="52" width="700" height="64" fill="#38bdf8" opacity="0.85"/>
+      <rect x="52" y="46" width="700" height="64" fill="#ff2a4b" stroke="#07080f" stroke-width="4"/>
+      <text x="78" y="88" fill="#07080f" font-family="'Arial Black', Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="1">TO BE CONTINUED...</text>
     </g>
 
     <!-- Motto -->
-    <text x="58" y="160" fill="#151515" font-family="'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="0.5">BUILD LOCAL.</text>
-    <text x="58" y="194" fill="#151515" font-family="'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="0.5">THINK GLOBAL.</text>
-    <rect x="60" y="204" width="240" height="8" fill="#d21f2b" transform="rotate(-0.6 60 204)"/>
+    <text x="58" y="160" fill="#f8fafc" font-family="'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="0.5">BUILD LOCAL.</text>
+    <text x="58" y="194" fill="#f8fafc" font-family="'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="0.5">THINK GLOBAL.</text>
+    <rect x="60" y="204" width="240" height="6" fill="#38bdf8" transform="rotate(-0.6 60 204)"/>
 
     <!-- Ink stamp -->
     <g transform="rotate(-5 1116 174)">
-      <rect x="1078" y="146" width="76" height="56" fill="#fffaf0" stroke="#151515" stroke-width="4"/>
-      <rect x="1085" y="153" width="62" height="42" fill="none" stroke="#151515" stroke-width="2" opacity="0.3"/>
-      <text x="1095" y="184" fill="#d21f2b" font-family="'Yu Gothic', Meiryo, sans-serif" font-size="30" font-weight="700">完</text>
+      <rect x="1078" y="146" width="76" height="56" fill="#0d101d" stroke="#ff2a4b" stroke-width="3.5"/>
+      <rect x="1085" y="153" width="62" height="42" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.45"/>
+      <text x="1095" y="184" fill="#ff2a4b" font-family="'Yu Gothic', Meiryo, sans-serif" font-size="30" font-weight="700">完</text>
     </g>
 
     <!-- Signature -->
-    <text x="58" y="228" fill="#151515" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="1.5">JAYASIMMA · GITHUB.COM/JAYASIMMA · 2026</text>
+    <text x="58" y="228" fill="#94a3b8" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="1.5">JAYASIMMA · GITHUB.COM/JAYASIMMA · 2026</text>
   </g>
 
-  <rect x="12" y="12" width="1256" height="236" fill="none" stroke="#151515" stroke-width="7"/>
+  <rect x="12" y="12" width="1256" height="236" rx="6" fill="none" stroke="#ff2a4b" stroke-width="3" opacity="0.85"/>
 </svg>

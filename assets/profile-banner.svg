@@ -1,99 +1,203 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="title desc">
   <title id="title">Jayasimma D — AI, machine learning, and full-stack builder</title>
-  <desc id="desc">Paper-and-ink manga banner with a red sun, speed lines, a cel-shaded mecha, and the Jayasimma wordmark.</desc>
+  <desc id="desc">Dark anime-themed animated banner with a glowing crimson eclipse, speed lines, levitating cel-shaded 3D mecha, and the Jayasimma wordmark.</desc>
 
   <defs>
-    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.7" fill="#151515" opacity="0.2"/>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080f"/>
+      <stop offset="55%" stop-color="#0d101d"/>
+      <stop offset="100%" stop-color="#160b14"/>
+    </linearGradient>
+
+    <radialGradient id="eclipse-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff2a4b" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#d21f2b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07080f" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="sun-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2a4b"/>
+      <stop offset="100%" stop-color="#8f0d1f"/>
+    </linearGradient>
+
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#ff2a4b" opacity="0.14"/>
     </pattern>
+
     <pattern id="dots-dense" width="9" height="9" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.4" fill="#151515" opacity="0.26"/>
+      <circle cx="1.5" cy="1.5" r="1.4" fill="#07080f" opacity="0.38"/>
     </pattern>
+
     <clipPath id="sun-clip">
-      <circle cx="1036" cy="160" r="142"/>
+      <circle cx="1036" cy="160" r="138"/>
     </clipPath>
+
     <clipPath id="frame-clip">
-      <rect x="12" y="12" width="1256" height="296" rx="4"/>
+      <rect x="12" y="12" width="1256" height="296" rx="6"/>
     </clipPath>
+
+    <style>
+      @keyframes floatMecha {
+        0%, 100% { transform: translate(916px, 42px) scale(0.94); }
+        50% { transform: translate(916px, 31px) scale(0.94); }
+      }
+      @keyframes visorBlink {
+        0%, 44%, 48%, 100% { opacity: 1; transform: scaleY(1); }
+        46% { opacity: 0.25; transform: scaleY(0.18); }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes orbitSpin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes speedDash {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: -120; }
+      }
+      @keyframes shardFloatA {
+        0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+        50% { transform: translate(-6px, -10px) rotate(12deg); }
+      }
+      @keyframes shardFloatB {
+        0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+        50% { transform: translate(8px, 8px) rotate(-14deg); }
+      }
+
+      .mecha-float {
+        animation: floatMecha 4.2s ease-in-out infinite;
+      }
+      .visor-eyes {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: visorBlink 5.2s ease-in-out infinite;
+      }
+      .eclipse-aura {
+        animation: pulseGlow 3.6s ease-in-out infinite;
+      }
+      .orbit-ring {
+        transform-origin: 1036px 160px;
+        animation: orbitSpin 26s linear infinite;
+      }
+      .speed-lines {
+        stroke-dasharray: 28 14;
+        animation: speedDash 2.8s linear infinite;
+      }
+      .shard-a {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: shardFloatA 3.4s ease-in-out infinite;
+      }
+      .shard-b {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: shardFloatB 3.9s ease-in-out infinite;
+      }
+    </style>
   </defs>
 
   <g clip-path="url(#frame-clip)">
-    <rect width="1280" height="320" fill="#f3eddf"/>
+    <!-- Dark anime backdrop -->
+    <rect width="1280" height="320" fill="url(#bg-grad)"/>
     <rect width="1280" height="320" fill="url(#dots)"/>
 
-    <!-- Speed lines -->
-    <g stroke="#151515" stroke-width="2" opacity="0.12">
-      <path d="M1280 12 700 298M1280 44 760 312M1280 76 820 320M1280 108 880 320M1280 140 940 320M1280 172 1000 320M1280 204 1060 320M1280 236 1120 320M1280 268 1180 320M1280 300 1240 320"/>
+    <!-- Eclipse ambient glow -->
+    <circle cx="1036" cy="160" r="220" fill="url(#eclipse-glow)" class="eclipse-aura"/>
+
+    <!-- Animated speed lines -->
+    <g stroke="#ff2a4b" stroke-width="1.8" opacity="0.22" class="speed-lines">
+      <path d="M1280 12 700 298M1280 44 760 312M1280 76 820 320M1280 108 880 320M1280 140 940 320M1280 172 1000 320M1280 204 1060 320M1280 236 1120 320"/>
       <path d="M1280 12 920 34M1280 24 970 8M1280 36 1020 2"/>
     </g>
 
-    <!-- Red sun + halftone -->
-    <circle cx="1036" cy="160" r="142" fill="#d21f2b"/>
+    <!-- Orbiting 3D HUD ring -->
+    <circle cx="1036" cy="160" r="158" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="14 10 4 10" opacity="0.45" class="orbit-ring"/>
+
+    <!-- Crimson eclipse sun + halftone -->
+    <circle cx="1036" cy="160" r="138" fill="url(#sun-grad)"/>
     <g clip-path="url(#sun-clip)">
-      <rect x="880" y="0" width="320" height="320" fill="url(#dots-dense)" opacity="0.55"/>
+      <rect x="880" y="0" width="320" height="320" fill="url(#dots-dense)" opacity="0.65"/>
     </g>
-    <circle cx="1036" cy="160" r="142" fill="none" stroke="#151515" stroke-width="7"/>
+    <circle cx="1036" cy="160" r="138" fill="none" stroke="#07080f" stroke-width="6"/>
+    <circle cx="1036" cy="160" r="142" fill="none" stroke="#ff2a4b" stroke-width="2" opacity="0.65"/>
 
-    <!-- Mecha head -->
-    <g transform="translate(916 42) scale(0.94)">
-      <path d="M126 210c46-6 92 12 118 44-32-8-58 0-80 22-15-27-25-50-38-66Z" fill="#d21f2b" stroke="#151515" stroke-width="8" stroke-linejoin="round"/>
-      <path d="M118 218c26 12 42 32 50 60-23-15-48-19-69-12 8-19 13-34 19-48Z" fill="#9e0f18" stroke="#151515" stroke-width="8" stroke-linejoin="round"/>
-      <path d="M62 204c30 18 94 18 124 0l16 30c-42 24-114 24-156 0Z" fill="#d21f2b" stroke="#151515" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Floating 3D-feel shards -->
+    <polygon points="865,64 881,76 870,92 854,78" fill="#38bdf8" opacity="0.85" class="shard-a"/>
+    <polygon points="1202,88 1218,98 1208,116 1192,102" fill="#ff2a4b" opacity="0.9" class="shard-b"/>
+    <polygon points="878,236 892,244 884,258 870,248" fill="#ff2a4b" opacity="0.8" class="shard-b"/>
 
-      <circle cx="32" cy="108" r="29" fill="#fffaf0" stroke="#151515" stroke-width="8"/>
-      <circle cx="32" cy="108" r="14" fill="#d21f2b" stroke="#151515" stroke-width="6"/>
-      <circle cx="214" cy="108" r="29" fill="#fffaf0" stroke="#151515" stroke-width="8"/>
-      <circle cx="214" cy="108" r="14" fill="#d21f2b" stroke="#151515" stroke-width="6"/>
+    <!-- Levitating Mecha head -->
+    <g class="mecha-float">
+      <!-- Scarf ribbons -->
+      <path d="M126 210c46-6 92 12 118 44-32-8-58 0-80 22-15-27-25-50-38-66Z" fill="#ff2a4b" stroke="#07080f" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M118 218c26 12 42 32 50 60-23-15-48-19-69-12 8-19 13-34 19-48Z" fill="#9e0f24" stroke="#07080f" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M62 204c30 18 94 18 124 0l16 30c-42 24-114 24-156 0Z" fill="#ff2a4b" stroke="#07080f" stroke-width="8" stroke-linejoin="round"/>
 
-      <ellipse cx="123" cy="108" rx="102" ry="90" fill="#fffaf0" stroke="#151515" stroke-width="10"/>
-      <path d="M26 108c8-54 50-90 97-90s89 36 97 90" fill="none" stroke="#151515" stroke-width="10" stroke-linecap="round" opacity="0.14"/>
+      <!-- Ear pods -->
+      <circle cx="32" cy="108" r="29" fill="#1b1f33" stroke="#07080f" stroke-width="8"/>
+      <circle cx="32" cy="108" r="14" fill="#ff2a4b" stroke="#07080f" stroke-width="6"/>
+      <circle cx="214" cy="108" r="29" fill="#1b1f33" stroke="#07080f" stroke-width="8"/>
+      <circle cx="214" cy="108" r="14" fill="#ff2a4b" stroke="#07080f" stroke-width="6"/>
 
-      <path d="M40 100c22-29 62-43 83-43s61 14 83 43c-10 33-45 53-83 53s-73-20-83-53Z" fill="#151515"/>
-      <path d="M52 98c20-21 51-33 71-33s51 12 71 33" fill="none" stroke="#fffaf0" stroke-width="4" opacity="0.18"/>
+      <!-- Helmet -->
+      <ellipse cx="123" cy="108" rx="102" ry="90" fill="#e6eaf5" stroke="#07080f" stroke-width="10"/>
+      <path d="M26 108c8-54 50-90 97-90s89 36 97 90" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" opacity="0.28"/>
 
-      <path d="m76 98 31-8 4 14-31 8Z" fill="#d21f2b"/>
-      <path d="m139 90 31 8-4 14-31-8Z" fill="#d21f2b"/>
-      <rect x="84" y="96" width="11" height="4" fill="#fffdf6" transform="rotate(-14 84 96)"/>
-      <rect x="151" y="96" width="11" height="4" fill="#fffdf6" transform="rotate(14 151 96)"/>
+      <!-- Visor -->
+      <path d="M40 100c22-29 62-43 83-43s61 14 83 43c-10 33-45 53-83 53s-73-20-83-53Z" fill="#090a12"/>
+      <path d="M52 98c20-21 51-33 71-33s51 12 71 33" fill="none" stroke="#38bdf8" stroke-width="3" opacity="0.35"/>
 
-      <rect x="104" y="142" width="39" height="7" rx="2" fill="#d21f2b" stroke="#151515" stroke-width="3"/>
-
-      <path d="M80 34 46 2l8 55 34 4Z" fill="#d21f2b" stroke="#151515" stroke-width="7" stroke-linejoin="round"/>
-      <path d="M167 34 201 2l-8 55-34 4Z" fill="#d21f2b" stroke="#151515" stroke-width="7" stroke-linejoin="round"/>
-      <path d="M62 20 53 11l4 24 10 2Z" fill="#fffdf6"/>
-      <path d="M185 20 194 11l-4 24-10 2Z" fill="#fffdf6"/>
-
-      <path d="M123 32 139 48l-16 16-16-16Z" fill="#d21f2b" stroke="#151515" stroke-width="6"/>
-      <path d="M123 28V2" stroke="#151515" stroke-width="6" stroke-linecap="round"/>
-      <circle cx="123" cy="0" r="10" fill="#d21f2b" stroke="#151515" stroke-width="5"/>
-    </g>
-
-    <!-- Left copy -->
-    <g>
-      <rect x="64" y="48" width="390" height="28" fill="#151515" transform="rotate(-1 64 48)"/>
-      <text x="76" y="68" fill="#f3eddf" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="2.2">AI / ML · FULL-STACK · OPEN SOURCE</text>
-
-      <text x="70" y="166" fill="#d21f2b" font-family="'Arial Black', Arial, sans-serif" font-size="86" font-weight="900" letter-spacing="-2" transform="translate(7 7)">JAYASIMMA</text>
-      <text x="70" y="166" fill="#151515" font-family="'Arial Black', Arial, sans-serif" font-size="86" font-weight="900" letter-spacing="-2">JAYASIMMA</text>
-
-      <text x="74" y="204" fill="#151515" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="1.8">JAYASIMMA D — COMPUTER SCIENCE ENGINEER</text>
-      <text x="74" y="232" fill="#151515" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="1.8">BUILD LOCAL. THINK GLOBAL.</text>
-
-      <g transform="rotate(-3 82 276)">
-        <rect x="74" y="256" width="96" height="32" fill="#d21f2b" stroke="#151515" stroke-width="4"/>
-        <text x="93" y="279" fill="#fffdf6" font-family="'Yu Gothic', Meiryo, sans-serif" font-size="18" font-weight="700" letter-spacing="2">前進</text>
+      <!-- Blinking glowing eyes -->
+      <g class="visor-eyes">
+        <path d="m76 98 31-8 4 14-31 8Z" fill="#ff2a4b"/>
+        <path d="m139 90 31 8-4 14-31-8Z" fill="#ff2a4b"/>
+        <rect x="84" y="96" width="11" height="4" fill="#ffffff" transform="rotate(-14 84 96)"/>
+        <rect x="151" y="96" width="11" height="4" fill="#ffffff" transform="rotate(14 151 96)"/>
       </g>
 
-      <text x="190" y="279" fill="#151515" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="1.6">@JAYASIMMA · GITHUB.COM/JAYASIMMA</text>
+      <!-- Mouth vent -->
+      <rect x="104" y="142" width="39" height="7" rx="2" fill="#ff2a4b" stroke="#07080f" stroke-width="3"/>
+
+      <!-- Horns -->
+      <path d="M80 34 46 2l8 55 34 4Z" fill="#ff2a4b" stroke="#07080f" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M167 34 201 2l-8 55-34 4Z" fill="#ff2a4b" stroke="#07080f" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M62 20 53 11l4 24 10 2Z" fill="#ffffff"/>
+      <path d="M185 20 194 11l-4 24-10 2Z" fill="#ffffff"/>
+
+      <!-- Crest + antenna -->
+      <path d="M123 32 139 48l-16 16-16-16Z" fill="#38bdf8" stroke="#07080f" stroke-width="6"/>
+      <path d="M123 28V2" stroke="#e6eaf5" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="123" cy="0" r="10" fill="#ff2a4b" stroke="#07080f" stroke-width="5"/>
     </g>
 
-    <!-- Caption stamp -->
+    <!-- Left typography -->
+    <g>
+      <rect x="64" y="48" width="410" height="28" fill="#ff2a4b" transform="rotate(-1 64 48)"/>
+      <text x="76" y="67" fill="#07080f" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="800" letter-spacing="2.2">AI / ML · 3D WEB · FULL-STACK</text>
+
+      <text x="70" y="166" fill="#ff2a4b" font-family="'Arial Black', Arial, sans-serif" font-size="86" font-weight="900" letter-spacing="-2" transform="translate(6 6)" opacity="0.85">JAYASIMMA</text>
+      <text x="70" y="166" fill="#f8fafc" font-family="'Arial Black', Arial, sans-serif" font-size="86" font-weight="900" letter-spacing="-2">JAYASIMMA</text>
+
+      <text x="74" y="204" fill="#cbd5e1" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="1.8">JAYASIMMA D — COMPUTER SCIENCE ENGINEER</text>
+      <text x="74" y="232" fill="#38bdf8" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="1.8">BUILD LOCAL. THINK GLOBAL.</text>
+
+      <g transform="rotate(-3 82 276)">
+        <rect x="74" y="256" width="96" height="32" fill="#ff2a4b" stroke="#07080f" stroke-width="3"/>
+        <text x="93" y="279" fill="#07080f" font-family="'Yu Gothic', Meiryo, sans-serif" font-size="18" font-weight="900" letter-spacing="2">前進</text>
+      </g>
+
+      <text x="190" y="279" fill="#94a3b8" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="1.6">@JAYASIMMA · GITHUB.COM/JAYASIMMA</text>
+    </g>
+
+    <!-- Dark caption stamp -->
     <g transform="rotate(2 1168 280)">
-      <rect x="1104" y="258" width="136" height="34" fill="#fffaf0" stroke="#151515" stroke-width="4"/>
-      <rect x="1110" y="264" width="136" height="34" fill="none" stroke="#151515" stroke-width="2" opacity="0.3"/>
-      <text x="1118" y="281" fill="#151515" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="1.5">PROFILE — 2026</text>
+      <rect x="1104" y="258" width="136" height="34" fill="#0d101d" stroke="#ff2a4b" stroke-width="3"/>
+      <text x="1118" y="280" fill="#f8fafc" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="1.5">PROFILE — 2026</text>
     </g>
   </g>
 
-  <rect x="12" y="12" width="1256" height="296" fill="none" stroke="#151515" stroke-width="7"/>
+  <!-- Outer neon frame -->
+  <rect x="12" y="12" width="1256" height="296" rx="6" fill="none" stroke="#ff2a4b" stroke-width="3" opacity="0.85"/>
 </svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-labelledby="title desc">
+  <title id="title">3D Animation and Full-Stack Architecture</title>
+  <desc id="desc">Dark anime 3D-style rotating wireframe core and cyber HUD divider for the skill roster.</desc>
+
+  <defs>
+    <linearGradient id="panel-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07080f"/>
+      <stop offset="50%" stop-color="#0f1221"/>
+      <stop offset="100%" stop-color="#07080f"/>
+    </linearGradient>
+
+    <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff2a4b" stop-opacity="0.5"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07080f" stop-opacity="0"/>
+    </radialGradient>
+
+    <style>
+      @keyframes spinSlow {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes spinReverse {
+        0% { transform: rotate(360deg); }
+        100% { transform: rotate(0deg); }
+      }
+      @keyframes pulseCore {
+        0%, 100% { transform: scale(0.92); opacity: 0.78; }
+        50% { transform: scale(1.06); opacity: 1; }
+      }
+      @keyframes scanLine {
+        0% { transform: translateX(-140px); opacity: 0; }
+        25% { opacity: 0.7; }
+        75% { opacity: 0.7; }
+        100% { transform: translateX(140px); opacity: 0; }
+      }
+
+      .ring-outer {
+        transform-origin: 180px 90px;
+        animation: spinSlow 14s linear infinite;
+      }
+      .ring-inner {
+        transform-origin: 180px 90px;
+        animation: spinReverse 9s linear infinite;
+      }
+      .core-cube {
+        transform-origin: 180px 90px;
+        animation: pulseCore 3.2s ease-in-out infinite;
+      }
+      .scan-bar {
+        animation: scanLine 3.6s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="1188" height="168" rx="8" fill="url(#panel-bg)" stroke="#ff2a4b" stroke-width="2" opacity="0.9"/>
+
+  <!-- 3D Isometric Wireframe Core -->
+  <circle cx="180" cy="90" r="78" fill="url(#core-glow)"/>
+  <g class="ring-outer">
+    <ellipse cx="180" cy="90" rx="58" ry="24" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="10 6" opacity="0.8"/>
+    <ellipse cx="180" cy="90" rx="24" ry="58" fill="none" stroke="#ff2a4b" stroke-width="1.6" stroke-dasharray="12 6" opacity="0.85"/>
+  </g>
+  <g class="ring-inner">
+    <circle cx="180" cy="90" r="40" fill="none" stroke="#f8fafc" stroke-width="1.2" stroke-dasharray="4 8" opacity="0.45"/>
+  </g>
+  <!-- 3D Cube projection -->
+  <g class="core-cube" stroke="#ff2a4b" stroke-width="2" fill="none" stroke-linejoin="round">
+    <polygon points="180,58 208,74 208,106 180,122 152,106 152,74" fill="#ff2a4b" fill-opacity="0.16"/>
+    <polyline points="152,74 180,90 208,74" stroke="#38bdf8"/>
+    <line x1="180" y1="90" x2="180" y2="122" stroke="#38bdf8"/>
+  </g>
+
+  <!-- Title & HUD Copy -->
+  <text x="290" y="64" fill="#ff2a4b" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="3">SYSTEM // 3D MOTION · AI · FULL-STACK ARSENAL</text>
+  <text x="290" y="106" fill="#f8fafc" font-family="'Arial Black', Arial, sans-serif" font-size="34" font-weight="900" letter-spacing="1.5">TECHNIQUE INDEX · 46 SKILLS</text>
+  <text x="290" y="136" fill="#94a3b8" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="600" letter-spacing="1">DARK ANIME EDITION · THREE.JS · REACT THREE FIBER · FRAMER MOTION · LOCAL LLMS</text>
+
+  <!-- Animated scan bar -->
+  <rect x="600" y="148" width="120" height="3" rx="1.5" fill="#38bdf8" class="scan-bar"/>
+
+  <!-- Right Japanese badge -->
+  <g transform="translate(1060, 56)">
+    <rect x="0" y="0" width="96" height="68" rx="4" fill="#0b0c14" stroke="#38bdf8" stroke-width="2"/>
+    <text x="48" y="34" text-anchor="middle" fill="#ff2a4b" font-family="'Yu Gothic', Meiryo, sans-serif" font-size="22" font-weight="800">覚醒</text>
+    <text x="48" y="56" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.5">AWAKENING</text>
+  </g>
+</svg>

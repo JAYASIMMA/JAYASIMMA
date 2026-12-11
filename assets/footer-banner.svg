@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" width="1280" height="260" role="img" aria-labelledby="title desc">
+  <title>To be continued — build local, think global</title>
+  <desc>Manga end-card footer with halftone dots, speed lines, a red TO BE CONTINUED block, a red sun, and an ink stamp.</desc>
+
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.7" fill="#151515" opacity="0.2"/>
+    </pattern>
+    <pattern id="dots-dense" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.4" fill="#151515" opacity="0.28"/>
+    </pattern>
+    <clipPath id="frame-clip">
+      <rect x="12" y="12" width="1256" height="236" rx="3"/>
+    </clipPath>
+    <clipPath id="sun-clip">
+      <circle cx="1088" cy="120" r="92"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <rect width="1280" height="260" fill="#f3eddf"/>
+    <rect width="1280" height="260" fill="url(#dots)"/>
+
+    <!-- Speed lines -->
+    <g stroke="#151515" stroke-width="2" opacity="0.12">
+      <path d="M1280 12 840 248M1280 48 900 260M1280 84 960 260M1280 120 1020 260M1280 156 1080 260M1280 192 1140 260M1280 228 1200 260"/>
+    </g>
+
+    <!-- Red sun + halftone -->
+    <circle cx="1088" cy="120" r="92" fill="#d21f2b"/>
+    <g clip-path="url(#sun-clip)">
+      <rect x="996" y="28" width="184" height="184" fill="url(#dots-dense)" opacity="0.5"/>
+    </g>
+    <circle cx="1088" cy="120" r="92" fill="none" stroke="#151515" stroke-width="6"/>
+
+    <!-- End-card block -->
+    <g transform="rotate(-1.2 62 66)">
+      <rect x="58" y="52" width="700" height="64" fill="#151515"/>
+      <rect x="52" y="46" width="700" height="64" fill="#d21f2b" stroke="#151515" stroke-width="5"/>
+      <text x="78" y="88" fill="#fffdf6" font-family="'Arial Black', Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="1">TO BE CONTINUED...</text>
+    </g>
+
+    <!-- Motto -->
+    <text x="58" y="160" fill="#151515" font-family="'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="0.5">BUILD LOCAL.</text>
+    <text x="58" y="194" fill="#151515" font-family="'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="0.5">THINK GLOBAL.</text>
+    <rect x="60" y="204" width="240" height="8" fill="#d21f2b" transform="rotate(-0.6 60 204)"/>
+
+    <!-- Ink stamp -->
+    <g transform="rotate(-5 1116 174)">
+      <rect x="1078" y="146" width="76" height="56" fill="#fffaf0" stroke="#151515" stroke-width="4"/>
+      <rect x="1085" y="153" width="62" height="42" fill="none" stroke="#151515" stroke-width="2" opacity="0.3"/>
+      <text x="1095" y="184" fill="#d21f2b" font-family="'Yu Gothic', Meiryo, sans-serif" font-size="30" font-weight="700">完</text>
+    </g>
+
+    <!-- Signature -->
+    <text x="58" y="228" fill="#151515" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="1.5">JAYASIMMA · GITHUB.COM/JAYASIMMA · 2026</text>
+  </g>
+
+  <rect x="12" y="12" width="1256" height="236" fill="none" stroke="#151515" stroke-width="7"/>
+</svg>

@@ -150,16 +150,20 @@
       <path d="M40 100c22-29 62-43 83-43s61 14 83 43c-10 33-45 53-83 53s-73-20-83-53Z" fill="#090a12"/>
       <path d="M52 98c20-21 51-33 71-33s51 12 71 33" fill="none" stroke="#38bdf8" stroke-width="3" opacity="0.35"/>
 
-      <!-- Blinking glowing eyes -->
+      <!-- Happy blinking glowing eyes -->
       <g class="visor-eyes">
-        <path d="m76 98 31-8 4 14-31 8Z" fill="#ff2a4b"/>
-        <path d="m139 90 31 8-4 14-31-8Z" fill="#ff2a4b"/>
-        <rect x="84" y="96" width="11" height="4" fill="#ffffff" transform="rotate(-14 84 96)"/>
-        <rect x="151" y="96" width="11" height="4" fill="#ffffff" transform="rotate(14 151 96)"/>
+        <path d="M74 104 Q91 84 108 104" fill="none" stroke="#ff2a4b" stroke-width="9" stroke-linecap="round"/>
+        <path d="M138 104 Q155 84 172 104" fill="none" stroke="#ff2a4b" stroke-width="9" stroke-linecap="round"/>
+        <path d="M81 97 Q91 87 101 97" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+        <path d="M145 97 Q155 87 165 97" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
       </g>
 
-      <!-- Mouth vent -->
-      <rect x="104" y="142" width="39" height="7" rx="2" fill="#ff2a4b" stroke="#07080f" stroke-width="3"/>
+      <!-- Cyber cheek blush -->
+      <ellipse cx="68" cy="116" rx="8" ry="4" fill="#ff2a4b" opacity="0.5"/>
+      <ellipse cx="178" cy="116" rx="8" ry="4" fill="#ff2a4b" opacity="0.5"/>
+
+      <!-- Happy smile -->
+      <path d="M103 124 Q123 144 143 124 Z" fill="#ff2a4b" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
 
       <!-- Horns -->
       <path d="M80 34 46 2l8 55 34 4Z" fill="#ff2a4b" stroke="#07080f" stroke-width="7" stroke-linejoin="round"/>
@@ -176,13 +180,13 @@
 
     <!-- Left typography -->
     <g>
-      <rect x="64" y="48" width="410" height="28" fill="#ff2a4b" transform="rotate(-1 64 48)"/>
-      <text x="76" y="67" fill="#07080f" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="800" letter-spacing="2.2">AI / ML · 3D WEB · FULL-STACK</text>
+      <rect x="64" y="48" width="445" height="28" fill="#ff2a4b" transform="rotate(-1 64 48)"/>
+      <text x="76" y="67" fill="#07080f" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="800" letter-spacing="2.2">INFRASTRUCTURE · AI / ML · 3D WEB</text>
 
       <text x="70" y="166" fill="#ff2a4b" font-family="'Arial Black', Arial, sans-serif" font-size="86" font-weight="900" letter-spacing="-2" transform="translate(6 6)" opacity="0.85">JAYASIMMA</text>
       <text x="70" y="166" fill="#f8fafc" font-family="'Arial Black', Arial, sans-serif" font-size="86" font-weight="900" letter-spacing="-2">JAYASIMMA</text>
 
-      <text x="74" y="204" fill="#cbd5e1" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="1.8">JAYASIMMA D — COMPUTER SCIENCE ENGINEER</text>
+      <text x="74" y="204" fill="#cbd5e1" font-family="Consolas, 'Courier New', monospace" font-size="14.5" font-weight="700" letter-spacing="1.4">JAYASIMMA D — AI &amp; INFRASTRUCTURE ENGINEER @ BETTRLABS</text>
       <text x="74" y="232" fill="#38bdf8" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="1.8">BUILD LOCAL. THINK GLOBAL.</text>
 
       <g transform="rotate(-3 82 276)">

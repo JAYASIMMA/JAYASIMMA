@@ -1,10 +1,10 @@
 <div align="center">
 
-![Jayasimma D — AI, machine learning, and full-stack builder](assets/profile-banner.svg)
+![Jayasimma D — AI & Infrastructure Engineer at BettrLabs](assets/profile-banner.svg)
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3200&pause=900&color=FF2A4B&center=true&vCenter=true&width=720&lines=Final-year+Computer+Science+Engineer+%C2%B7+Local-First+AI;3D+Web+%26+Motion+%C2%B7+React+Three+Fiber+%C2%B7+Framer+Motion;Bilingual+LLMs+%C2%B7+Full-Stack+Builder+%C2%B7+Open+Source)](https://github.com/JAYASIMMA)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3200&pause=900&color=FF2A4B&center=true&vCenter=true&width=720&lines=AI+%26+Infrastructure+Engineer+at+BettrLabs;Cloud+%26+Systems+Architecture+%C2%B7+Local-First+AI;3D+Web+%26+Motion+%C2%B7+Bilingual+LLMs+%C2%B7+Open+Source)](https://github.com/JAYASIMMA)
 
 <br/>
 
@@ -16,13 +16,13 @@
 
 > **Build local. Think global.**
 >
-> Final-year Computer Science & Engineering student at **Chettinad College of Engineering and Technology**. I build local-first AI systems, bilingual language models, interactive 3D web experiences, and full-stack software with a dark-anime aesthetic.
+> Working as an **AI & Infrastructure Engineer** at **BettrLabs**. I architect reliable cloud and local-first AI systems, bilingual language models, interactive 3D web experiences, and full-stack software with a dark-anime aesthetic.
 
 ---
 
 ## 01 — Engineering Philosophy
 
-I work at the intersection of **AI/ML**, **local LLMs**, **3D web motion**, and **full-stack engineering** — taking ideas from notebook experiments to production software people can open, interact with, and trust.
+I work at the intersection of **AI/ML**, **cloud & systems infrastructure**, **local LLMs**, and **3D web motion** — taking ideas from notebook experiments to resilient, production-ready software.
 
 - **Local-first by design** — capable AI should run on hardware people already own.
 - **Accessible by default** — if only researchers can run it, the build isn't finished.

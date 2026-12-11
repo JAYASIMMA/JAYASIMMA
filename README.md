@@ -98,38 +98,38 @@ A fine-tuned **TinyLlama** model for **Tamil + English** instruction following, 
 <td width="50%" valign="top">
 
 #### 🗡️ Languages
-![Languages 3D Skill Icons](assets/skills-languages.svg)
+![Languages 3D Tech Spheres](assets/skills-languages.svg)
 
 #### 🎴 Frontend, 3D & Motion
-![Frontend, 3D & Motion 3D Skill Icons](assets/skills-frontend.svg)
+![Frontend, 3D & Motion 3D Tech Spheres](assets/skills-frontend.svg)
 
 #### 🏯 Backend & APIs
-![Backend & APIs 3D Skill Icons](assets/skills-backend.svg)
+![Backend & APIs 3D Tech Spheres](assets/skills-backend.svg)
 
 #### 🧪 Quality & Testing
-![Quality & Testing 3D Skill Icons](assets/skills-testing.svg)
+![Quality & Testing 3D Tech Spheres](assets/skills-testing.svg)
 
 </td>
 <td width="50%" valign="top">
 
 #### 🧠 AI, Models & Local LLMs
-![AI, Models & Local LLMs 3D Skill Icons](assets/skills-ai.svg)
+![AI, Models & Local LLMs 3D Tech Spheres](assets/skills-ai.svg)
 
 #### 🧿 Data & Graph Storage
-![Data & Graph Storage 3D Skill Icons](assets/skills-data.svg)
+![Data & Graph Storage 3D Tech Spheres](assets/skills-data.svg)
 
 #### 🛠️ Infrastructure & Cloud
-![Infrastructure & Cloud 3D Skill Icons](assets/skills-infra.svg)
+![Infrastructure & Cloud 3D Tech Spheres](assets/skills-infra.svg)
 
 #### 🔋 Edge Hardware AI
-![Edge Hardware AI 3D Skill Icons](assets/skills-edge.svg)
+![Edge Hardware AI 3D Tech Spheres](assets/skills-edge.svg)
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary>⚡ <b>Expand full 46-technique index &amp; active training quests</b></summary>
+<summary>⚡ <b>Expand full 46-technology index &amp; active training quests</b></summary>
 
 <br/>
 

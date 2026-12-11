@@ -1,130 +1,259 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548 210" width="548" height="210" role="img" aria-label="Infrastructure &amp; Cloud 3D animated logos">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 572 498" width="572" height="498" role="img" aria-label="Infrastructure &amp; Cloud big 3D rotating spheres">
   <defs>
-    <linearGradient id="tile-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#191e34"/>
-      <stop offset="100%" stop-color="#0b0d17"/>
-    </linearGradient>
+    <radialGradient id="orb-0" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#2496ED" stop-opacity="0.45"/>
+      <stop offset="48%" stop-color="#171c32"/>
+      <stop offset="100%" stop-color="#05060c"/>
+    </radialGradient>
+    <radialGradient id="orb-1" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FCC624" stop-opacity="0.45"/>
+      <stop offset="48%" stop-color="#171c32"/>
+      <stop offset="100%" stop-color="#05060c"/>
+    </radialGradient>
+    <radialGradient id="orb-2" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#F05032" stop-opacity="0.45"/>
+      <stop offset="48%" stop-color="#171c32"/>
+      <stop offset="100%" stop-color="#05060c"/>
+    </radialGradient>
+    <radialGradient id="orb-3" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#F64935" stop-opacity="0.45"/>
+      <stop offset="48%" stop-color="#171c32"/>
+      <stop offset="100%" stop-color="#05060c"/>
+    </radialGradient>
+    <radialGradient id="orb-4" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#4EAA25" stop-opacity="0.45"/>
+      <stop offset="48%" stop-color="#171c32"/>
+      <stop offset="100%" stop-color="#05060c"/>
+    </radialGradient>
+    <radialGradient id="orb-5" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FF9900" stop-opacity="0.45"/>
+      <stop offset="48%" stop-color="#171c32"/>
+      <stop offset="100%" stop-color="#05060c"/>
+    </radialGradient>
+    <radialGradient id="orb-6" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.45"/>
+      <stop offset="48%" stop-color="#171c32"/>
+      <stop offset="100%" stop-color="#05060c"/>
+    </radialGradient>
     <style>
-      @keyframes float3D {
+      @keyframes floatOrb {
         0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-4px); }
+        50% { transform: translateY(-6px); }
       }
-      @keyframes pulseLogo {
-        0%, 100% { transform: scale(0.96); opacity: 0.88; }
-        50% { transform: scale(1.06); opacity: 1; }
+      @keyframes spinOrb {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
       }
-      .tile-float {
-        animation: float3D 3.4s ease-in-out infinite;
+      @keyframes spinMeridian {
+        0% { transform: scaleX(1); opacity: 0.72; }
+        50% { transform: scaleX(0.22); opacity: 0.35; }
+        100% { transform: scaleX(1); opacity: 0.72; }
       }
-      .logo-pulse {
-        transform-origin: 12px 12px;
-        animation: pulseLogo 2.8s ease-in-out infinite;
+      @keyframes shadowPulse {
+        0%, 100% { transform: scale(1); opacity: 0.88; }
+        50% { transform: scale(0.82); opacity: 0.52; }
+      }
+      .orb-float {
+        animation: floatOrb 3.6s ease-in-out infinite;
+      }
+      .orb-spin {
+        animation: spinOrb 8s linear infinite;
+      }
+      .orb-meridian {
+        animation: spinMeridian 4.5s ease-in-out infinite;
+      }
+      .shadow-pulse {
+        animation: shadowPulse 3.6s ease-in-out infinite;
       }
     </style>
   </defs>
-  <g transform="translate(8, 10)">
-    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#2496ED" stroke-opacity="0.35" stroke-width="1"/>
-    <g class="tile-float" style="animation-delay: 0.0s;">
-      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
-      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#2496ED" stroke-opacity="0.72" stroke-width="1.4"/>
-      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
-      <!-- 3D animated logo socket -->
-      <g transform="translate(9, 8)">
-        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
-        <rect x="0" y="0" width="32" height="32" rx="8" fill="#2496ED" fill-opacity="0.14" stroke="#2496ED" stroke-width="1.3"/>
-        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 0.0s;"><rect x="5" y="10" width="3" height="2.6" fill="#2496ED"/><rect x="9" y="10" width="3" height="2.6" fill="#2496ED"/><rect x="13" y="10" width="3" height="2.6" fill="#2496ED"/><rect x="9" y="6.5" width="3" height="2.6" fill="#2496ED"/><path d="M3 13.5H20.5C19.8 17.5 16.5 19.5 11.5 19.5C6.5 19.5 3.5 17 3 13.5Z" fill="#2496ED"/></g></g>
+  <g transform="translate(98, 68)">
+    <!-- Floor 3D shadow -->
+    <ellipse cx="0" cy="52" rx="34" ry="8" fill="#020307" opacity="0.88" class="shadow-pulse" style="animation-delay: 0.0s;"/>
+    <!-- Floating big 3D rotatable sphere -->
+    <g class="orb-float" style="animation-delay: 0.0s;">
+      <!-- Outer rotating 3D orbital rings -->
+      <g class="orb-spin" style="animation-duration: 7.0s;">
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#2496ED" stroke-width="1.6" stroke-dasharray="16 8 4 8" opacity="0.78" transform="rotate(-22)"/>
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#38BDF8" stroke-width="1.1" stroke-dasharray="8 12" opacity="0.48" transform="rotate(34)"/>
       </g>
-      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">Docker</text>
+      <!-- Big 3D Sphere body with radial lighting (r=42) -->
+      <circle cx="0" cy="0" r="42" fill="url(#orb-0)" stroke="#2496ED" stroke-opacity="0.8" stroke-width="1.8"/>
+      <!-- Rotating 3D meridian wireframe inside sphere -->
+      <g class="orb-meridian" style="animation-duration: 7.0s;">
+        <ellipse cx="0" cy="0" rx="20" ry="41.5" fill="none" stroke="#2496ED" stroke-opacity="0.3" stroke-width="1.2"/>
+        <ellipse cx="0" cy="0" rx="41.5" ry="15" fill="none" stroke="#f8fafc" stroke-opacity="0.16" stroke-width="1"/>
+      </g>
+      <!-- Specular 3D gloss highlight -->
+      <ellipse cx="-14" cy="-17" rx="14" ry="7.5" fill="#ffffff" opacity="0.24" transform="rotate(-30 -14 -17)"/>
+      <!-- Centered scaled-up vector tech logo -->
+      <g transform="translate(-25.8, -25.8) scale(2.15)">
+        <rect x="5" y="10" width="3" height="2.6" fill="#2496ED"/><rect x="9" y="10" width="3" height="2.6" fill="#2496ED"/><rect x="13" y="10" width="3" height="2.6" fill="#2496ED"/><rect x="9" y="6.5" width="3" height="2.6" fill="#2496ED"/><path d="M3 13.5H20.5C19.8 17.5 16.5 19.5 11.5 19.5C6.5 19.5 3.5 17 3 13.5Z" fill="#2496ED"/>
+      </g>
     </g>
+    <!-- Label -->
+    <text x="0" y="76" text-anchor="middle" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">Docker</text>
   </g>
-  <g transform="translate(190, 10)">
-    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#FCC624" stroke-opacity="0.35" stroke-width="1"/>
-    <g class="tile-float" style="animation-delay: 0.35s;">
-      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
-      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#FCC624" stroke-opacity="0.72" stroke-width="1.4"/>
-      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
-      <!-- 3D animated logo socket -->
-      <g transform="translate(9, 8)">
-        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
-        <rect x="0" y="0" width="32" height="32" rx="8" fill="#FCC624" fill-opacity="0.14" stroke="#FCC624" stroke-width="1.3"/>
-        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 0.35s;"><ellipse cx="12" cy="13" rx="6" ry="7" fill="#1E2235" stroke="#FCC624" stroke-width="1.4"/><ellipse cx="12" cy="14" rx="3.8" ry="4.8" fill="#F8FAFC"/><circle cx="10.2" cy="8.5" r="1" fill="#FCC624"/><circle cx="13.8" cy="8.5" r="1" fill="#FCC624"/><polygon points="10.5,10.5 13.5,10.5 12,12.5" fill="#FCC624"/></g></g>
+  <g transform="translate(286, 68)">
+    <!-- Floor 3D shadow -->
+    <ellipse cx="0" cy="52" rx="34" ry="8" fill="#020307" opacity="0.88" class="shadow-pulse" style="animation-delay: 0.4s;"/>
+    <!-- Floating big 3D rotatable sphere -->
+    <g class="orb-float" style="animation-delay: 0.4s;">
+      <!-- Outer rotating 3D orbital rings -->
+      <g class="orb-spin" style="animation-duration: 8.5s;">
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#FCC624" stroke-width="1.6" stroke-dasharray="16 8 4 8" opacity="0.78" transform="rotate(-22)"/>
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#38BDF8" stroke-width="1.1" stroke-dasharray="8 12" opacity="0.48" transform="rotate(34)"/>
       </g>
-      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">Linux</text>
+      <!-- Big 3D Sphere body with radial lighting (r=42) -->
+      <circle cx="0" cy="0" r="42" fill="url(#orb-1)" stroke="#FCC624" stroke-opacity="0.8" stroke-width="1.8"/>
+      <!-- Rotating 3D meridian wireframe inside sphere -->
+      <g class="orb-meridian" style="animation-duration: 8.5s;">
+        <ellipse cx="0" cy="0" rx="20" ry="41.5" fill="none" stroke="#FCC624" stroke-opacity="0.3" stroke-width="1.2"/>
+        <ellipse cx="0" cy="0" rx="41.5" ry="15" fill="none" stroke="#f8fafc" stroke-opacity="0.16" stroke-width="1"/>
+      </g>
+      <!-- Specular 3D gloss highlight -->
+      <ellipse cx="-14" cy="-17" rx="14" ry="7.5" fill="#ffffff" opacity="0.24" transform="rotate(-30 -14 -17)"/>
+      <!-- Centered scaled-up vector tech logo -->
+      <g transform="translate(-25.8, -25.8) scale(2.15)">
+        <ellipse cx="12" cy="13" rx="6" ry="7" fill="#1E2235" stroke="#FCC624" stroke-width="1.4"/><ellipse cx="12" cy="14" rx="3.8" ry="4.8" fill="#F8FAFC"/><circle cx="10.2" cy="8.5" r="1" fill="#FCC624"/><circle cx="13.8" cy="8.5" r="1" fill="#FCC624"/><polygon points="10.5,10.5 13.5,10.5 12,12.5" fill="#FCC624"/>
+      </g>
     </g>
+    <!-- Label -->
+    <text x="0" y="76" text-anchor="middle" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">Linux</text>
   </g>
-  <g transform="translate(372, 10)">
-    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#F05032" stroke-opacity="0.35" stroke-width="1"/>
-    <g class="tile-float" style="animation-delay: 0.7s;">
-      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
-      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#F05032" stroke-opacity="0.72" stroke-width="1.4"/>
-      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
-      <!-- 3D animated logo socket -->
-      <g transform="translate(9, 8)">
-        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
-        <rect x="0" y="0" width="32" height="32" rx="8" fill="#F05032" fill-opacity="0.14" stroke="#F05032" stroke-width="1.3"/>
-        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 0.7s;"><rect x="6" y="6" width="12" height="12" rx="2" fill="#F05032" transform="rotate(45 12 12)"/><circle cx="12" cy="8.5" r="1.4" fill="#FFFFFF"/><circle cx="12" cy="15.5" r="1.4" fill="#FFFFFF"/><circle cx="15" cy="12" r="1.4" fill="#FFFFFF"/><path d="M12 8.5V15.5M12 11L15 12" stroke="#FFFFFF" stroke-width="1.4"/></g></g>
+  <g transform="translate(474, 68)">
+    <!-- Floor 3D shadow -->
+    <ellipse cx="0" cy="52" rx="34" ry="8" fill="#020307" opacity="0.88" class="shadow-pulse" style="animation-delay: 0.8s;"/>
+    <!-- Floating big 3D rotatable sphere -->
+    <g class="orb-float" style="animation-delay: 0.8s;">
+      <!-- Outer rotating 3D orbital rings -->
+      <g class="orb-spin" style="animation-duration: 10.0s;">
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#F05032" stroke-width="1.6" stroke-dasharray="16 8 4 8" opacity="0.78" transform="rotate(-22)"/>
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#38BDF8" stroke-width="1.1" stroke-dasharray="8 12" opacity="0.48" transform="rotate(34)"/>
       </g>
-      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">Git</text>
+      <!-- Big 3D Sphere body with radial lighting (r=42) -->
+      <circle cx="0" cy="0" r="42" fill="url(#orb-2)" stroke="#F05032" stroke-opacity="0.8" stroke-width="1.8"/>
+      <!-- Rotating 3D meridian wireframe inside sphere -->
+      <g class="orb-meridian" style="animation-duration: 10.0s;">
+        <ellipse cx="0" cy="0" rx="20" ry="41.5" fill="none" stroke="#F05032" stroke-opacity="0.3" stroke-width="1.2"/>
+        <ellipse cx="0" cy="0" rx="41.5" ry="15" fill="none" stroke="#f8fafc" stroke-opacity="0.16" stroke-width="1"/>
+      </g>
+      <!-- Specular 3D gloss highlight -->
+      <ellipse cx="-14" cy="-17" rx="14" ry="7.5" fill="#ffffff" opacity="0.24" transform="rotate(-30 -14 -17)"/>
+      <!-- Centered scaled-up vector tech logo -->
+      <g transform="translate(-25.8, -25.8) scale(2.15)">
+        <rect x="6" y="6" width="12" height="12" rx="2" fill="#F05032" transform="rotate(45 12 12)"/><circle cx="12" cy="8.5" r="1.4" fill="#FFFFFF"/><circle cx="12" cy="15.5" r="1.4" fill="#FFFFFF"/><circle cx="15" cy="12" r="1.4" fill="#FFFFFF"/><path d="M12 8.5V15.5M12 11L15 12" stroke="#FFFFFF" stroke-width="1.4"/>
+      </g>
     </g>
+    <!-- Label -->
+    <text x="0" y="76" text-anchor="middle" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">Git</text>
   </g>
-  <g transform="translate(8, 76)">
-    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#F64935" stroke-opacity="0.35" stroke-width="1"/>
-    <g class="tile-float" style="animation-delay: 1.05s;">
-      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
-      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#F64935" stroke-opacity="0.72" stroke-width="1.4"/>
-      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
-      <!-- 3D animated logo socket -->
-      <g transform="translate(9, 8)">
-        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
-        <rect x="0" y="0" width="32" height="32" rx="8" fill="#F64935" fill-opacity="0.14" stroke="#F64935" stroke-width="1.3"/>
-        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 1.05s;"><polygon points="12,3 20,7.5 20,16.5 12,21 4,16.5 4,7.5" fill="#F64935"/><path d="M4 7.5L12 12L20 7.5M12 12V21" fill="none" stroke="#FFFFFF" stroke-width="1.5"/></g></g>
+  <g transform="translate(98, 228)">
+    <!-- Floor 3D shadow -->
+    <ellipse cx="0" cy="52" rx="34" ry="8" fill="#020307" opacity="0.88" class="shadow-pulse" style="animation-delay: 1.2s;"/>
+    <!-- Floating big 3D rotatable sphere -->
+    <g class="orb-float" style="animation-delay: 1.2s;">
+      <!-- Outer rotating 3D orbital rings -->
+      <g class="orb-spin" style="animation-duration: 11.5s;">
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#F64935" stroke-width="1.6" stroke-dasharray="16 8 4 8" opacity="0.78" transform="rotate(-22)"/>
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#38BDF8" stroke-width="1.1" stroke-dasharray="8 12" opacity="0.48" transform="rotate(34)"/>
       </g>
-      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">Git LFS</text>
+      <!-- Big 3D Sphere body with radial lighting (r=42) -->
+      <circle cx="0" cy="0" r="42" fill="url(#orb-3)" stroke="#F64935" stroke-opacity="0.8" stroke-width="1.8"/>
+      <!-- Rotating 3D meridian wireframe inside sphere -->
+      <g class="orb-meridian" style="animation-duration: 11.5s;">
+        <ellipse cx="0" cy="0" rx="20" ry="41.5" fill="none" stroke="#F64935" stroke-opacity="0.3" stroke-width="1.2"/>
+        <ellipse cx="0" cy="0" rx="41.5" ry="15" fill="none" stroke="#f8fafc" stroke-opacity="0.16" stroke-width="1"/>
+      </g>
+      <!-- Specular 3D gloss highlight -->
+      <ellipse cx="-14" cy="-17" rx="14" ry="7.5" fill="#ffffff" opacity="0.24" transform="rotate(-30 -14 -17)"/>
+      <!-- Centered scaled-up vector tech logo -->
+      <g transform="translate(-25.8, -25.8) scale(2.15)">
+        <polygon points="12,3 20,7.5 20,16.5 12,21 4,16.5 4,7.5" fill="#F64935"/><path d="M4 7.5L12 12L20 7.5M12 12V21" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+      </g>
     </g>
+    <!-- Label -->
+    <text x="0" y="76" text-anchor="middle" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">Git LFS</text>
   </g>
-  <g transform="translate(190, 76)">
-    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#4EAA25" stroke-opacity="0.35" stroke-width="1"/>
-    <g class="tile-float" style="animation-delay: 1.4s;">
-      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
-      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#4EAA25" stroke-opacity="0.72" stroke-width="1.4"/>
-      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
-      <!-- 3D animated logo socket -->
-      <g transform="translate(9, 8)">
-        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
-        <rect x="0" y="0" width="32" height="32" rx="8" fill="#4EAA25" fill-opacity="0.14" stroke="#4EAA25" stroke-width="1.3"/>
-        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 1.4s;"><rect x="3" y="4.5" width="18" height="15" rx="3" fill="#121628" stroke="#4EAA25" stroke-width="1.8"/><path d="M6.5 9.5L10 12L6.5 14.5M12 14.5H16.5" fill="none" stroke="#4EAA25" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <g transform="translate(286, 228)">
+    <!-- Floor 3D shadow -->
+    <ellipse cx="0" cy="52" rx="34" ry="8" fill="#020307" opacity="0.88" class="shadow-pulse" style="animation-delay: 1.6s;"/>
+    <!-- Floating big 3D rotatable sphere -->
+    <g class="orb-float" style="animation-delay: 1.6s;">
+      <!-- Outer rotating 3D orbital rings -->
+      <g class="orb-spin" style="animation-duration: 7.0s;">
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#4EAA25" stroke-width="1.6" stroke-dasharray="16 8 4 8" opacity="0.78" transform="rotate(-22)"/>
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#38BDF8" stroke-width="1.1" stroke-dasharray="8 12" opacity="0.48" transform="rotate(34)"/>
       </g>
-      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">Bash</text>
+      <!-- Big 3D Sphere body with radial lighting (r=42) -->
+      <circle cx="0" cy="0" r="42" fill="url(#orb-4)" stroke="#4EAA25" stroke-opacity="0.8" stroke-width="1.8"/>
+      <!-- Rotating 3D meridian wireframe inside sphere -->
+      <g class="orb-meridian" style="animation-duration: 7.0s;">
+        <ellipse cx="0" cy="0" rx="20" ry="41.5" fill="none" stroke="#4EAA25" stroke-opacity="0.3" stroke-width="1.2"/>
+        <ellipse cx="0" cy="0" rx="41.5" ry="15" fill="none" stroke="#f8fafc" stroke-opacity="0.16" stroke-width="1"/>
+      </g>
+      <!-- Specular 3D gloss highlight -->
+      <ellipse cx="-14" cy="-17" rx="14" ry="7.5" fill="#ffffff" opacity="0.24" transform="rotate(-30 -14 -17)"/>
+      <!-- Centered scaled-up vector tech logo -->
+      <g transform="translate(-25.8, -25.8) scale(2.15)">
+        <rect x="3" y="4.5" width="18" height="15" rx="3" fill="#121628" stroke="#4EAA25" stroke-width="1.8"/><path d="M6.5 9.5L10 12L6.5 14.5M12 14.5H16.5" fill="none" stroke="#4EAA25" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
     </g>
+    <!-- Label -->
+    <text x="0" y="76" text-anchor="middle" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">Bash</text>
   </g>
-  <g transform="translate(372, 76)">
-    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#FF9900" stroke-opacity="0.35" stroke-width="1"/>
-    <g class="tile-float" style="animation-delay: 1.75s;">
-      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
-      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#FF9900" stroke-opacity="0.72" stroke-width="1.4"/>
-      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
-      <!-- 3D animated logo socket -->
-      <g transform="translate(9, 8)">
-        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
-        <rect x="0" y="0" width="32" height="32" rx="8" fill="#FF9900" fill-opacity="0.14" stroke="#FF9900" stroke-width="1.3"/>
-        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 1.75s;"><text x="12" y="13" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.2" font-weight="900">aws</text><path d="M6 16C9.5 18.2 14.5 18.2 18 16" fill="none" stroke="#FF9900" stroke-width="1.8" stroke-linecap="round"/><polygon points="17,15 19.2,16.2 17.6,17.8" fill="#FF9900"/></g></g>
+  <g transform="translate(474, 228)">
+    <!-- Floor 3D shadow -->
+    <ellipse cx="0" cy="52" rx="34" ry="8" fill="#020307" opacity="0.88" class="shadow-pulse" style="animation-delay: 2.0s;"/>
+    <!-- Floating big 3D rotatable sphere -->
+    <g class="orb-float" style="animation-delay: 2.0s;">
+      <!-- Outer rotating 3D orbital rings -->
+      <g class="orb-spin" style="animation-duration: 8.5s;">
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#FF9900" stroke-width="1.6" stroke-dasharray="16 8 4 8" opacity="0.78" transform="rotate(-22)"/>
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#38BDF8" stroke-width="1.1" stroke-dasharray="8 12" opacity="0.48" transform="rotate(34)"/>
       </g>
-      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">AWS</text>
+      <!-- Big 3D Sphere body with radial lighting (r=42) -->
+      <circle cx="0" cy="0" r="42" fill="url(#orb-5)" stroke="#FF9900" stroke-opacity="0.8" stroke-width="1.8"/>
+      <!-- Rotating 3D meridian wireframe inside sphere -->
+      <g class="orb-meridian" style="animation-duration: 8.5s;">
+        <ellipse cx="0" cy="0" rx="20" ry="41.5" fill="none" stroke="#FF9900" stroke-opacity="0.3" stroke-width="1.2"/>
+        <ellipse cx="0" cy="0" rx="41.5" ry="15" fill="none" stroke="#f8fafc" stroke-opacity="0.16" stroke-width="1"/>
+      </g>
+      <!-- Specular 3D gloss highlight -->
+      <ellipse cx="-14" cy="-17" rx="14" ry="7.5" fill="#ffffff" opacity="0.24" transform="rotate(-30 -14 -17)"/>
+      <!-- Centered scaled-up vector tech logo -->
+      <g transform="translate(-25.8, -25.8) scale(2.15)">
+        <text x="12" y="13" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.2" font-weight="900">aws</text><path d="M6 16C9.5 18.2 14.5 18.2 18 16" fill="none" stroke="#FF9900" stroke-width="1.8" stroke-linecap="round"/><polygon points="17,15 19.2,16.2 17.6,17.8" fill="#FF9900"/>
+      </g>
     </g>
+    <!-- Label -->
+    <text x="0" y="76" text-anchor="middle" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">AWS</text>
   </g>
-  <g transform="translate(8, 142)">
-    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#4285F4" stroke-opacity="0.35" stroke-width="1"/>
-    <g class="tile-float" style="animation-delay: 0.0s;">
-      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
-      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#4285F4" stroke-opacity="0.72" stroke-width="1.4"/>
-      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
-      <!-- 3D animated logo socket -->
-      <g transform="translate(9, 8)">
-        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
-        <rect x="0" y="0" width="32" height="32" rx="8" fill="#4285F4" fill-opacity="0.14" stroke="#4285F4" stroke-width="1.3"/>
-        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 0.0s;"><path d="M16.5 16.5H8A4 4 0 0 1 7.6 8.5A5 5 0 0 1 17.2 10A3.5 3.5 0 0 1 16.5 16.5Z" fill="none" stroke="#4285F4" stroke-width="2" stroke-linejoin="round"/><path d="M9 16.5H16.5" stroke="#FBBC05" stroke-width="2" stroke-linecap="round"/><path d="M7.6 8.5A5 5 0 0 1 14 6.2" fill="none" stroke="#EA4335" stroke-width="2" stroke-linecap="round"/></g></g>
+  <g transform="translate(98, 388)">
+    <!-- Floor 3D shadow -->
+    <ellipse cx="0" cy="52" rx="34" ry="8" fill="#020307" opacity="0.88" class="shadow-pulse" style="animation-delay: 0.0s;"/>
+    <!-- Floating big 3D rotatable sphere -->
+    <g class="orb-float" style="animation-delay: 0.0s;">
+      <!-- Outer rotating 3D orbital rings -->
+      <g class="orb-spin" style="animation-duration: 10.0s;">
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#4285F4" stroke-width="1.6" stroke-dasharray="16 8 4 8" opacity="0.78" transform="rotate(-22)"/>
+        <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#38BDF8" stroke-width="1.1" stroke-dasharray="8 12" opacity="0.48" transform="rotate(34)"/>
       </g>
-      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">Google Cloud</text>
+      <!-- Big 3D Sphere body with radial lighting (r=42) -->
+      <circle cx="0" cy="0" r="42" fill="url(#orb-6)" stroke="#4285F4" stroke-opacity="0.8" stroke-width="1.8"/>
+      <!-- Rotating 3D meridian wireframe inside sphere -->
+      <g class="orb-meridian" style="animation-duration: 10.0s;">
+        <ellipse cx="0" cy="0" rx="20" ry="41.5" fill="none" stroke="#4285F4" stroke-opacity="0.3" stroke-width="1.2"/>
+        <ellipse cx="0" cy="0" rx="41.5" ry="15" fill="none" stroke="#f8fafc" stroke-opacity="0.16" stroke-width="1"/>
+      </g>
+      <!-- Specular 3D gloss highlight -->
+      <ellipse cx="-14" cy="-17" rx="14" ry="7.5" fill="#ffffff" opacity="0.24" transform="rotate(-30 -14 -17)"/>
+      <!-- Centered scaled-up vector tech logo -->
+      <g transform="translate(-25.8, -25.8) scale(2.15)">
+        <path d="M16.5 16.5H8A4 4 0 0 1 7.6 8.5A5 5 0 0 1 17.2 10A3.5 3.5 0 0 1 16.5 16.5Z" fill="none" stroke="#4285F4" stroke-width="2" stroke-linejoin="round"/><path d="M9 16.5H16.5" stroke="#FBBC05" stroke-width="2" stroke-linecap="round"/><path d="M7.6 8.5A5 5 0 0 1 14 6.2" fill="none" stroke="#EA4335" stroke-width="2" stroke-linecap="round"/>
+      </g>
     </g>
+    <!-- Label -->
+    <text x="0" y="76" text-anchor="middle" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">Google Cloud</text>
   </g>
 </svg>

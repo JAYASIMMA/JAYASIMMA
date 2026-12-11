@@ -73,7 +73,7 @@
 
   <!-- Title & HUD Copy -->
   <text x="290" y="64" fill="#ff2a4b" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="3">SYSTEM // 3D MOTION · AI · FULL-STACK ARSENAL</text>
-  <text x="290" y="106" fill="#f8fafc" font-family="'Arial Black', Arial, sans-serif" font-size="34" font-weight="900" letter-spacing="1.5">TECHNIQUE INDEX · 46 SKILLS</text>
+  <text x="290" y="106" fill="#f8fafc" font-family="'Arial Black', Arial, sans-serif" font-size="34" font-weight="900" letter-spacing="1.5">3D TECH STACK · CORE ARSENAL</text>
   <text x="290" y="136" fill="#94a3b8" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="600" letter-spacing="1">DARK ANIME EDITION · THREE.JS · REACT THREE FIBER · FRAMER MOTION · LOCAL LLMS</text>
 
   <!-- Animated scan bar -->

@@ -82,18 +82,111 @@ A fine-tuned **TinyLlama** for **Tamil + English** instructions, built so useful
 
 ---
 
-## 04 — Arsenal
+## 04 — Skill roster
 
-| Layer | Tools |
+<div align="center">
+
+### ⚡ TECHNIQUE INDEX · 46 SKILLS · ONE BUILD AT A TIME ⚡
+
+*Every tool has a role. Every role has a story. These are the techniques in my current arsenal — not manufactured proficiency scores.*
+
+</div>
+
+### 🗡️ Power system — languages
+
+| # | Skill technique | Special move |
+|:--:|:--|:--|
+| 01 | `C` | Systems foundation and low-level logic |
+| 02 | `Python` | AI experiments, automation, and model work |
+| 03 | `Java` | Structured application development |
+| 04 | `JavaScript` | Interactive web behavior |
+| 05 | `Go` | Fast services and developer tooling |
+| 06 | `Rust` | Safe systems and performance exploration |
+| 07 | `Dart` | Cross-platform application development |
+| 08 | `SQL` | Structured data and relational queries |
+
+### 🎴 Frontline arc — web, UI, and motion
+
+| # | Skill technique | Special move |
+|:--:|:--|:--|
+| 09 | `React` | Component-driven interfaces |
+| 10 | `TypeScript` | Typed contracts across the stack |
+| 11 | `Vite` | Fast frontend development and builds |
+| 12 | `HTML5` | Semantic web structure |
+| 13 | `CSS3` | Responsive visual systems |
+| 14 | `Flutter` | Cross-platform mobile interfaces |
+| 15 | `Streamlit` | Rapid data and AI interfaces |
+| 16 | `Three.js` | Browser-based 3D scenes |
+| 17 | `React Three Fiber` | Declarative 3D in React |
+| 18 | `Framer Motion` | Route, layout, and interaction motion |
+
+### 🏯 Server arc — backend and APIs
+
+| # | Skill technique | Special move |
+|:--:|:--|:--|
+| 19 | `Node.js` | JavaScript runtime services |
+| 20 | `Express` | Lightweight HTTP APIs |
+| 21 | `Prisma` | Type-safe data access |
+
+### 🧠 AI awakening arc — models and intelligence
+
+| # | Skill technique | Special move |
+|:--:|:--|:--|
+| 22 | `PyTorch` | Deep learning and model experimentation |
+| 23 | `TensorFlow` | Machine learning workflows |
+| 24 | `Hugging Face` | Open model and dataset ecosystem |
+| 25 | `LangChain` | LLM application orchestration |
+| 26 | `Ollama` | Local model serving |
+| 27 | `ONNX Runtime` | Portable model inference |
+| 28 | `llama.cpp` | Efficient local LLM execution |
+| 29 | `LM Studio` | Desktop model experimentation |
+| 30 | `RAG` | Grounded retrieval-based generation |
+| 31 | `TinyLlama` | Compact local language models |
+
+### 🧿 Data scrolls — storage and graphs
+
+| # | Skill technique | Special move |
+|:--:|:--|:--|
+| 32 | `MongoDB` | Document-oriented application data |
+| 33 | `PostgreSQL` | Production relational data |
+| 34 | `SQLite` | Embedded and local-first storage |
+| 35 | `Neo4j` | Relationship and graph data |
+
+### 🛠️ Forge arc — infrastructure and cloud
+
+| # | Skill technique | Special move |
+|:--:|:--|:--|
+| 36 | `Docker` | Reproducible development environments |
+| 37 | `Linux` | AI workloads and server systems |
+| 38 | `Git` | Version control and collaboration |
+| 39 | `Git LFS` | Large model and asset versioning |
+| 40 | `Bash` | Command-line automation |
+| 41 | `AWS` | Cloud infrastructure and deployment |
+| 42 | `Google Cloud` | Cloud platform experimentation |
+
+### 🔋 Edge power-up — hardware AI
+
+| # | Skill technique | Special move |
+|:--:|:--|:--|
+| 43 | `Ryzen AI` | On-device AI acceleration |
+| 44 | `NPU` | Neural processing at the edge |
+| 45 | `ONNX` | Portable model formats |
+
+### 🧪 Trial arc — quality
+
+| # | Skill technique | Special move |
+|:--:|:--|:--|
+| 46 | `Cucumber` | Behavior-driven acceptance testing |
+
+### 🧭 Current training quests
+
+| Quest | Direction |
 |:--|:--|
-| **Languages** | `C` · `Python` · `Java` · `JavaScript` · `Go` · `Rust` · `Dart` · `SQL` |
-| **Frontend & mobile** | `React` · `TypeScript` · `Vite` · `HTML5` · `CSS3` · `Flutter` · `Streamlit` |
-| **Backend & APIs** | `Node.js` · `Express` · `Prisma` |
-| **AI & ML** | `PyTorch` · `TensorFlow` · `Hugging Face` · `LangChain` · `Ollama` · `ONNX Runtime` · `llama.cpp` · `LM Studio` · `RAG` |
-| **Data** | `MongoDB` · `PostgreSQL` · `SQLite` · `Neo4j` |
-| **Infra & cloud** | `Docker` · `Linux` · `Git` · `Git LFS` · `Bash` · `AWS` · `Google Cloud` |
-| **Edge AI** | `Ryzen AI` · `NPU` · `ONNX` |
-| **Testing** | `Cucumber` |
+| `LLM fine-tuning` | Better compact models |
+| `Quantization` | Smaller, faster local inference |
+| `GGUF` | Practical model packaging |
+| `RAG pipelines` | Useful, grounded assistants |
+| `Linux for AI` | Reliable local workloads |
 
 ---
 

@@ -2,6 +2,8 @@
 
 <div align="center">
 
+![Jayasimma D — AI, machine learning, and full-stack builder](assets/profile-banner.svg)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jayasimma-d-4057ab27b/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jayasimmamomdad@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/JAYASIMMA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JAYASIMMA)
@@ -15,6 +17,7 @@
 - **Computer Science Engineer** (4th year) at **Chettinad College of Engineering and Technology**
 - Passionate about **Artificial Intelligence**, **Machine Learning**, **LLMs**, and **Open Source**
 - Building **BharatBuddy** — a local AI assistant to empower developers and communities in India
+- Building **Codefolio** — a shonen-manga software showcase with a cel-shaded 3D mecha and Framer Motion interactions
 - Motto: *Build local, think global.*
 
 ---
@@ -266,7 +269,29 @@ I'm looking to **collaborate** on:
 
 ---
 
-## Featured Project
+## Featured Builds
+
+### Codefolio — Shonen-Manga Software Showcase
+
+<div align="center">
+
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/JAYASIMMA/codefolio)
+[![Stars](https://img.shields.io/github/stars/JAYASIMMA/codefolio?style=for-the-badge&color=d21f2b)](https://github.com/JAYASIMMA/codefolio/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/JAYASIMMA/codefolio?style=for-the-badge&color=151515)](https://github.com/JAYASIMMA/codefolio/commits/main)
+
+</div>
+
+A full-stack project showcase wrapped in an ink-and-paper shonen-manga theme. The React client pairs a typed Express API with a cel-shaded React Three Fiber mecha, Framer Motion route transitions, live search, technology filters, and fully local SVG artwork.
+
+**Highlights:**
+- **3D hero agent** — primitive-built mecha with `MeshToonMaterial`, inverted-hull outlines, a blinking visor, and individually animated scarf ribbons
+- **Motion system** — route transitions, a shared-layout filter highlight, grid layout animations, cursor-reactive card tilt, and reduced-motion support throughout
+- **Manga art direction** — paper/ink/red palette, halftone fields, speed lines, hard-shadow panels, and speech-bubble chips
+- **Read-only API** — search, technology filters, detail routes, structured 404s, and integration tests
+
+`React` · `TypeScript` · `Vite` · `Express` · `Three.js` · `Framer Motion`
+
+---
 
 ### BharatBuddy
 

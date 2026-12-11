@@ -38,8 +38,8 @@
 
     <style>
       @keyframes floatMecha {
-        0%, 100% { transform: translate(916px, 42px) scale(0.94); }
-        50% { transform: translate(916px, 31px) scale(0.94); }
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-11px); }
       }
       @keyframes visorBlink {
         0%, 44%, 48%, 100% { opacity: 1; transform: scaleY(1); }
@@ -129,7 +129,8 @@
     <polygon points="878,236 892,244 884,258 870,248" fill="#ff2a4b" opacity="0.8" class="shard-b"/>
 
     <!-- Levitating Mecha head -->
-    <g class="mecha-float">
+    <g transform="translate(916 42) scale(0.94)">
+      <g class="mecha-float">
       <!-- Scarf ribbons -->
       <path d="M126 210c46-6 92 12 118 44-32-8-58 0-80 22-15-27-25-50-38-66Z" fill="#ff2a4b" stroke="#07080f" stroke-width="8" stroke-linejoin="round"/>
       <path d="M118 218c26 12 42 32 50 60-23-15-48-19-69-12 8-19 13-34 19-48Z" fill="#9e0f24" stroke="#07080f" stroke-width="8" stroke-linejoin="round"/>
@@ -170,6 +171,7 @@
       <path d="M123 32 139 48l-16 16-16-16Z" fill="#38bdf8" stroke="#07080f" stroke-width="6"/>
       <path d="M123 28V2" stroke="#e6eaf5" stroke-width="5" stroke-linecap="round"/>
       <circle cx="123" cy="0" r="10" fill="#ff2a4b" stroke="#07080f" stroke-width="5"/>
+      </g>
     </g>
 
     <!-- Left typography -->

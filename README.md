@@ -8,58 +8,54 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jayasimma_D-0B0C14?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/jayasimma-d-4057ab27b/) [![Email](https://img.shields.io/badge/Email-jayasimmamomdad@gmail.com-0B0C14?style=for-the-badge&logo=gmail&logoColor=FF2A4B)](mailto:jayasimmamomdad@gmail.com) [![Codefolio](https://img.shields.io/badge/Codefolio-View_the_3D_Build-FF2A4B?style=for-the-badge&logo=github&logoColor=0B0C14)](https://github.com/JAYASIMMA/codefolio)
+[![Codefolio](https://img.shields.io/badge/Codefolio-3D_Portfolio-FF2A4B?style=for-the-badge&logo=github&logoColor=0B0C14)](https://github.com/JAYASIMMA/codefolio) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jayasimma_D-0B0C14?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/jayasimma-d-4057ab27b/) [![Email](https://img.shields.io/badge/Email-jayasimmamomdad@gmail.com-0B0C14?style=for-the-badge&logo=gmail&logoColor=FF2A4B)](mailto:jayasimmamomdad@gmail.com)
 
 </div>
 
+<br/>
+
 > **Build local. Think global.**
 >
-> I build AI that runs on hardware people already own — bilingual language models, retrieval pipelines, 3D interactive web experiences, and full-stack software with a dark-anime soul. Final-year CSE at **Chettinad College of Engineering and Technology**.
+> Final-year Computer Science & Engineering student at **Chettinad College of Engineering and Technology**. I build local-first AI systems, bilingual language models, interactive 3D web experiences, and full-stack software with a dark-anime aesthetic.
 
 ---
 
-## 01 — Origin
+## 01 — Engineering Philosophy
 
-I work where **AI/ML**, **LLMs**, **3D web motion**, and **full-stack engineering** meet: taking an idea from a notebook cell to something people can actually open, use, and feel.
+I work at the intersection of **AI/ML**, **local LLMs**, **3D web motion**, and **full-stack engineering** — taking ideas from notebook experiments to production software people can open, interact with, and trust.
 
-- **Local-first** — useful models should run on the machines people already have.
-- **Accessible by default** — if only researchers can use it, it isn't finished.
-- **Open by habit** — the best thing to do with a working build is share it.
-
----
-
-## 02 — Currently building
-
-| Project | What it is | Status |
-|:--|:--|:--|
-| **BharatBuddy** | A fine-tuned TinyLlama for Tamil + English instructions, built for local inference | `PRIVATE BUILD` |
-| **[Codefolio](https://github.com/JAYASIMMA/codefolio)** | A shonen-manga software showcase with a cel-shaded 3D mecha | `OPEN SOURCE` |
+- **Local-first by design** — capable AI should run on hardware people already own.
+- **Accessible by default** — if only researchers can run it, the build isn't finished.
+- **Open by habit** — shipping clean, documented systems that others can learn from and extend.
 
 ---
 
-## 03 — Featured builds
+## 02 — Active & Featured Builds
 
-### Codefolio — a showcase with a shonen soul
+| Project | Focus | Stack | Status |
+|:--|:--|:--|:--|
+| **[Codefolio](https://github.com/JAYASIMMA/codefolio)** | Shonen-manga software showcase with a cel-shaded 3D mecha | `React` · `TS` · `R3F` · `Three.js` · `Framer Motion` · `Express` | `OPEN SOURCE` |
+| **BharatBuddy** | Quantized TinyLlama fine-tuned for Tamil + English local inference | `Python` · `PyTorch` · `Hugging Face` · `TinyLlama` · `Ollama` | `PRIVATE BUILD` |
 
-A full-stack portfolio wrapped in an ink-and-paper manga theme. React and TypeScript on the front, a typed Express API behind it, and custom SVG art everywhere — no stock images, no external fonts.
+---
 
-The hero is a code-split **React Three Fiber** scene: a mecha built from primitives, shaded with `MeshToonMaterial` and inverted-hull ink outlines. It blinks, rises into frame, and tracks the cursor through damped parallax while its scarf ribbons move independently.
+### Codefolio — Cel-Shaded 3D & Motion Architecture
+
+A full-stack portfolio wrapped in an ink-and-paper manga aesthetic — React and TypeScript on the front, a typed Express API behind it, and custom SVG art throughout.
+
+The hero features a code-split **React Three Fiber** scene: a cel-shaded 3D mecha built from primitives using `MeshToonMaterial` and inverted-hull ink outlines. It rises into frame, blinks, and tracks cursor movement via damped parallax while its scarf ribbons animate independently.
 
 <div align="center">
 
 ![Codefolio's cel-shaded mecha turning toward the cursor — animated 3D preview](https://github.com/JAYASIMMA/codefolio/raw/main/docs/agent-demo.gif)
 
-*The live 3D hero: cursor-reactive parallax, a blinking visor, orbiting shards, and scarf ribbons moving independently.*
+*Live 3D hero: cursor-reactive parallax, blinking visor, orbiting shards, and independent scarf physics.*
 
 </div>
 
-**Inside the 3D & animation build:**
-
-- **3D agent** — toon shading, ink outlines, entry rise, blinking visor, orbiting shards, per-ribbon scarf motion
-- **Motion system** — route transitions, staggered reveals, a shared-layout filter highlight, layout-animated grid, card tilt, scroll progress
-- **Manga art direction** — halftone fields, speed lines, hard-shadow panels, speech-bubble chips
-- **Real product behavior** — live search, URL-synced filters, detail routes, loading/empty/error states, 404, keyboard and ARIA support
-- **Reduced motion** — a static mecha pose and `MotionConfig reducedMotion="user"` across the app
+- **3D Pipeline** — Toon shading, inverted-hull outlines, entry rise, blinking visor, orbiting shards, and per-ribbon scarf motion.
+- **Motion System** — Route transitions, staggered reveals, shared-layout filter highlights, layout-animated grids, card tilt, and scroll progress.
+- **Product Engineering** — Live search, URL-synced filters, detail routes, loading/empty/error states, 404 handling, keyboard navigation, and `MotionConfig reducedMotion="user"`.
 
 <div align="center">
 
@@ -73,16 +69,13 @@ The hero is a code-split **React Three Fiber** scene: a mecha built from primiti
 
 ---
 
-### BharatBuddy — AI that speaks Tamil and English
+### BharatBuddy — Bilingual Local LLM (Tamil + English)
 
-A fine-tuned **TinyLlama** for **Tamil + English** instructions, built so useful language AI can run locally instead of behind a data center. Quantization keeps the footprint small; the instruction tuning keeps both languages natural.
+A fine-tuned **TinyLlama** model for **Tamil + English** instruction following, engineered for local execution without cloud GPUs. Quantization keeps the memory footprint compact while preserving bilingual fluency.
 
-**Inside the build:**
-
-- **Bilingual instruction tuning** — Tamil and English in one model
-- **Local-first inference** — optimized for quantized deployment
-- **Fast startup, small footprint** — designed for ordinary hardware
-- **Drop-in integration** — built to fit into existing workflows
+- **Bilingual Instruction Tuning** — Unified Tamil and English instruction dataset.
+- **Local-First Inference** — Optimized for quantized edge and laptop deployment.
+- **Drop-In Integration** — Built to plug directly into local assistant and RAG workflows.
 
 <div align="center">
 
@@ -92,179 +85,110 @@ A fine-tuned **TinyLlama** for **Tamil + English** instructions, built so useful
 
 ---
 
-## 04 — Skill roster (Dark Anime Edition)
+## 03 — Application Stack & Technique Arsenal
 
 <div align="center">
 
 ![3D Animation and Full-Stack Architecture](assets/tech-stack-3d.svg)
 
-*Every tool has a role. Every role has a story. These are the techniques in my current arsenal — not manufactured proficiency scores.*
-
 </div>
 
-### 🗡️ Power system — languages
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+#### 🗡️ Languages
+![C](https://img.shields.io/badge/C-0B0C14?style=flat-square&logo=c&logoColor=A8B9CC) ![Python](https://img.shields.io/badge/Python-0B0C14?style=flat-square&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/Java-0B0C14?style=flat-square&logo=openjdk&logoColor=ED8B00) ![JavaScript](https://img.shields.io/badge/JavaScript-0B0C14?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Go](https://img.shields.io/badge/Go-0B0C14?style=flat-square&logo=go&logoColor=00ADD8) ![Rust](https://img.shields.io/badge/Rust-0B0C14?style=flat-square&logo=rust&logoColor=FF2A4B) ![Dart](https://img.shields.io/badge/Dart-0B0C14?style=flat-square&logo=dart&logoColor=0175C2) ![SQL](https://img.shields.io/badge/SQL-0B0C14?style=flat-square&logo=postgresql&logoColor=38BDF8)
 
-![C](https://img.shields.io/badge/C-0B0C14?style=for-the-badge&logo=c&logoColor=A8B9CC) ![Python](https://img.shields.io/badge/Python-0B0C14?style=for-the-badge&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/Java-0B0C14?style=for-the-badge&logo=openjdk&logoColor=ED8B00) ![JavaScript](https://img.shields.io/badge/JavaScript-0B0C14?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Go](https://img.shields.io/badge/Go-0B0C14?style=for-the-badge&logo=go&logoColor=00ADD8) ![Rust](https://img.shields.io/badge/Rust-0B0C14?style=for-the-badge&logo=rust&logoColor=FF2A4B) ![Dart](https://img.shields.io/badge/Dart-0B0C14?style=for-the-badge&logo=dart&logoColor=0175C2) ![SQL](https://img.shields.io/badge/SQL-0B0C14?style=for-the-badge&logo=postgresql&logoColor=38BDF8)
+#### 🎴 Frontend, 3D & Motion
+![React](https://img.shields.io/badge/React-0B0C14?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-0B0C14?style=flat-square&logo=typescript&logoColor=3178C6) ![Vite](https://img.shields.io/badge/Vite-0B0C14?style=flat-square&logo=vite&logoColor=646CFF) ![HTML5](https://img.shields.io/badge/HTML5-0B0C14?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0B0C14?style=flat-square&logo=css3&logoColor=1572B6) ![Flutter](https://img.shields.io/badge/Flutter-0B0C14?style=flat-square&logo=flutter&logoColor=02569B) ![Streamlit](https://img.shields.io/badge/Streamlit-0B0C14?style=flat-square&logo=streamlit&logoColor=FF4B4B) ![Three.js](https://img.shields.io/badge/Three.js-0B0C14?style=flat-square&logo=threedotjs&logoColor=FF2A4B) ![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-0B0C14?style=flat-square&logo=react&logoColor=38BDF8) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0B0C14?style=flat-square&logo=framer&logoColor=F8FAFC)
 
-</div>
+#### 🏯 Backend & APIs
+![Node.js](https://img.shields.io/badge/Node.js-0B0C14?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-0B0C14?style=flat-square&logo=express&logoColor=F8FAFC) ![Prisma](https://img.shields.io/badge/Prisma-0B0C14?style=flat-square&logo=prisma&logoColor=38BDF8)
 
-| # | Skill technique | Special move |
-|:--:|:--|:--|
-| 01 | `C` | Systems foundation and low-level logic |
-| 02 | `Python` | AI experiments, automation, and model work |
-| 03 | `Java` | Structured application development |
-| 04 | `JavaScript` | Interactive web behavior |
-| 05 | `Go` | Fast services and developer tooling |
-| 06 | `Rust` | Safe systems and performance exploration |
-| 07 | `Dart` | Cross-platform application development |
-| 08 | `SQL` | Structured data and relational queries |
+#### 🧪 Quality & Testing
+![Cucumber](https://img.shields.io/badge/Cucumber-0B0C14?style=flat-square&logo=cucumber&logoColor=23D96C)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧠 AI, Models & Local LLMs
+![PyTorch](https://img.shields.io/badge/PyTorch-0B0C14?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![TensorFlow](https://img.shields.io/badge/TensorFlow-0B0C14?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-0B0C14?style=flat-square&logo=huggingface&logoColor=FFD21E) ![LangChain](https://img.shields.io/badge/LangChain-0B0C14?style=flat-square&logo=langchain&logoColor=38BDF8) ![Ollama](https://img.shields.io/badge/Ollama-0B0C14?style=flat-square&logo=ollama&logoColor=F8FAFC) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-0B0C14?style=flat-square&logo=onnx&logoColor=005CED) ![llama.cpp](https://img.shields.io/badge/llama.cpp-0B0C14?style=flat-square&logo=cplusplus&logoColor=FF2A4B) ![LM Studio](https://img.shields.io/badge/LM_Studio-0B0C14?style=flat-square&logoColor=38BDF8) ![RAG](https://img.shields.io/badge/RAG-0B0C14?style=flat-square&logoColor=FF2A4B) ![TinyLlama](https://img.shields.io/badge/TinyLlama-0B0C14?style=flat-square&logoColor=FF2A4B)
+
+#### 🧿 Data & Graph Storage
+![MongoDB](https://img.shields.io/badge/MongoDB-0B0C14?style=flat-square&logo=mongodb&logoColor=47A248) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0C14?style=flat-square&logo=postgresql&logoColor=4169E1) ![SQLite](https://img.shields.io/badge/SQLite-0B0C14?style=flat-square&logo=sqlite&logoColor=38BDF8) ![Neo4j](https://img.shields.io/badge/Neo4j-0B0C14?style=flat-square&logo=neo4j&logoColor=008CC1)
+
+#### 🛠️ Infrastructure & Cloud
+![Docker](https://img.shields.io/badge/Docker-0B0C14?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-0B0C14?style=flat-square&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-0B0C14?style=flat-square&logo=git&logoColor=F05032) ![Git LFS](https://img.shields.io/badge/Git_LFS-0B0C14?style=flat-square&logo=gitlfs&logoColor=F64935) ![Bash](https://img.shields.io/badge/Bash-0B0C14?style=flat-square&logo=gnubash&logoColor=4EAA25) ![AWS](https://img.shields.io/badge/AWS-0B0C14?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-0B0C14?style=flat-square&logo=googlecloud&logoColor=4285F4)
+
+#### 🔋 Edge Hardware AI
+![Ryzen AI](https://img.shields.io/badge/Ryzen_AI-0B0C14?style=flat-square&logo=amd&logoColor=ED1C24) ![NPU](https://img.shields.io/badge/NPU-0B0C14?style=flat-square&logoColor=38BDF8) ![ONNX](https://img.shields.io/badge/ONNX-0B0C14?style=flat-square&logo=onnx&logoColor=005CED)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary>⚡ <b>Expand full 46-technique index &amp; active training quests</b></summary>
+
+<br/>
+
+| # | Arc | Technique | Role |
+|:--:|:--|:--|:--|
+| 01 | Languages | `C` | Systems foundation and low-level logic |
+| 02 | Languages | `Python` | AI experiments, automation, and model work |
+| 03 | Languages | `Java` | Structured application development |
+| 04 | Languages | `JavaScript` | Interactive web behavior |
+| 05 | Languages | `Go` | Fast services and developer tooling |
+| 06 | Languages | `Rust` | Safe systems and performance exploration |
+| 07 | Languages | `Dart` | Cross-platform application development |
+| 08 | Languages | `SQL` | Structured data and relational queries |
+| 09 | Frontline | `React` | Component-driven interfaces |
+| 10 | Frontline | `TypeScript` | Typed contracts across the stack |
+| 11 | Frontline | `Vite` | Fast frontend development and builds |
+| 12 | Frontline | `HTML5` | Semantic web structure |
+| 13 | Frontline | `CSS3` | Responsive visual systems |
+| 14 | Frontline | `Flutter` | Cross-platform mobile interfaces |
+| 15 | Frontline | `Streamlit` | Rapid data and AI interfaces |
+| 16 | Frontline | `Three.js` | Browser-based 3D scenes |
+| 17 | Frontline | `React Three Fiber` | Declarative 3D in React |
+| 18 | Frontline | `Framer Motion` | Route, layout, and interaction motion |
+| 19 | Server | `Node.js` | JavaScript runtime services |
+| 20 | Server | `Express` | Lightweight HTTP APIs |
+| 21 | Server | `Prisma` | Type-safe data access |
+| 22 | AI Awakening | `PyTorch` | Deep learning and model experimentation |
+| 23 | AI Awakening | `TensorFlow` | Machine learning workflows |
+| 24 | AI Awakening | `Hugging Face` | Open model and dataset ecosystem |
+| 25 | AI Awakening | `LangChain` | LLM application orchestration |
+| 26 | AI Awakening | `Ollama` | Local model serving |
+| 27 | AI Awakening | `ONNX Runtime` | Portable model inference |
+| 28 | AI Awakening | `llama.cpp` | Efficient local LLM execution |
+| 29 | AI Awakening | `LM Studio` | Desktop model experimentation |
+| 30 | AI Awakening | `RAG` | Grounded retrieval-based generation |
+| 31 | AI Awakening | `TinyLlama` | Compact local language models |
+| 32 | Data Scrolls | `MongoDB` | Document-oriented application data |
+| 33 | Data Scrolls | `PostgreSQL` | Production relational data |
+| 34 | Data Scrolls | `SQLite` | Embedded and local-first storage |
+| 35 | Data Scrolls | `Neo4j` | Relationship and graph data |
+| 36 | Forge | `Docker` | Reproducible development environments |
+| 37 | Forge | `Linux` | AI workloads and server systems |
+| 38 | Forge | `Git` | Version control and collaboration |
+| 39 | Forge | `Git LFS` | Large model and asset versioning |
+| 40 | Forge | `Bash` | Command-line automation |
+| 41 | Forge | `AWS` | Cloud infrastructure and deployment |
+| 42 | Forge | `Google Cloud` | Cloud platform experimentation |
+| 43 | Edge AI | `Ryzen AI` | On-device AI acceleration |
+| 44 | Edge AI | `NPU` | Neural processing at the edge |
+| 45 | Edge AI | `ONNX` | Portable model formats |
+| 46 | Trial | `Cucumber` | Behavior-driven acceptance testing |
+
+**🧭 Active Training Quests:** `LLM fine-tuning` (compact models) · `Quantization` (smaller, faster local inference) · `GGUF` (practical model packaging) · `RAG pipelines` (grounded assistants) · `Linux for AI` (reliable local workloads)
+
+</details>
 
 ---
 
-### 🎴 Frontline arc — web, UI, 3D & motion
-
-<div align="center">
-
-![React](https://img.shields.io/badge/React-0B0C14?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-0B0C14?style=for-the-badge&logo=typescript&logoColor=3178C6) ![Vite](https://img.shields.io/badge/Vite-0B0C14?style=for-the-badge&logo=vite&logoColor=646CFF) ![HTML5](https://img.shields.io/badge/HTML5-0B0C14?style=for-the-badge&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0B0C14?style=for-the-badge&logo=css3&logoColor=1572B6) ![Flutter](https://img.shields.io/badge/Flutter-0B0C14?style=for-the-badge&logo=flutter&logoColor=02569B) ![Streamlit](https://img.shields.io/badge/Streamlit-0B0C14?style=for-the-badge&logo=streamlit&logoColor=FF4B4B) ![Three.js](https://img.shields.io/badge/Three.js-0B0C14?style=for-the-badge&logo=threedotjs&logoColor=FF2A4B) ![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-0B0C14?style=for-the-badge&logo=react&logoColor=38BDF8) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0B0C14?style=for-the-badge&logo=framer&logoColor=F8FAFC)
-
-</div>
-
-| # | Skill technique | Special move |
-|:--:|:--|:--|
-| 09 | `React` | Component-driven interfaces |
-| 10 | `TypeScript` | Typed contracts across the stack |
-| 11 | `Vite` | Fast frontend development and builds |
-| 12 | `HTML5` | Semantic web structure |
-| 13 | `CSS3` | Responsive visual systems |
-| 14 | `Flutter` | Cross-platform mobile interfaces |
-| 15 | `Streamlit` | Rapid data and AI interfaces |
-| 16 | `Three.js` | Browser-based 3D scenes |
-| 17 | `React Three Fiber` | Declarative 3D in React |
-| 18 | `Framer Motion` | Route, layout, and interaction motion |
-
----
-
-### 🏯 Server arc — backend and APIs
-
-<div align="center">
-
-![Node.js](https://img.shields.io/badge/Node.js-0B0C14?style=for-the-badge&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-0B0C14?style=for-the-badge&logo=express&logoColor=F8FAFC) ![Prisma](https://img.shields.io/badge/Prisma-0B0C14?style=for-the-badge&logo=prisma&logoColor=38BDF8)
-
-</div>
-
-| # | Skill technique | Special move |
-|:--:|:--|:--|
-| 19 | `Node.js` | JavaScript runtime services |
-| 20 | `Express` | Lightweight HTTP APIs |
-| 21 | `Prisma` | Type-safe data access |
-
----
-
-### 🧠 AI awakening arc — models and intelligence
-
-<div align="center">
-
-![PyTorch](https://img.shields.io/badge/PyTorch-0B0C14?style=for-the-badge&logo=pytorch&logoColor=EE4C2C) ![TensorFlow](https://img.shields.io/badge/TensorFlow-0B0C14?style=for-the-badge&logo=tensorflow&logoColor=FF6F00) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-0B0C14?style=for-the-badge&logo=huggingface&logoColor=FFD21E) ![LangChain](https://img.shields.io/badge/LangChain-0B0C14?style=for-the-badge&logo=langchain&logoColor=1C3C3C) ![Ollama](https://img.shields.io/badge/Ollama-0B0C14?style=for-the-badge&logo=ollama&logoColor=F8FAFC) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-0B0C14?style=for-the-badge&logo=onnx&logoColor=005CED) ![llama.cpp](https://img.shields.io/badge/llama.cpp-0B0C14?style=for-the-badge&logo=cplusplus&logoColor=FF2A4B) ![LM Studio](https://img.shields.io/badge/LM_Studio-0B0C14?style=for-the-badge&logoColor=38BDF8) ![RAG](https://img.shields.io/badge/RAG-0B0C14?style=for-the-badge&logoColor=FF2A4B) ![TinyLlama](https://img.shields.io/badge/TinyLlama-0B0C14?style=for-the-badge&logoColor=FF2A4B)
-
-</div>
-
-| # | Skill technique | Special move |
-|:--:|:--|:--|
-| 22 | `PyTorch` | Deep learning and model experimentation |
-| 23 | `TensorFlow` | Machine learning workflows |
-| 24 | `Hugging Face` | Open model and dataset ecosystem |
-| 25 | `LangChain` | LLM application orchestration |
-| 26 | `Ollama` | Local model serving |
-| 27 | `ONNX Runtime` | Portable model inference |
-| 28 | `llama.cpp` | Efficient local LLM execution |
-| 29 | `LM Studio` | Desktop model experimentation |
-| 30 | `RAG` | Grounded retrieval-based generation |
-| 31 | `TinyLlama` | Compact local language models |
-
----
-
-### 🧿 Data scrolls — storage and graphs
-
-<div align="center">
-
-![MongoDB](https://img.shields.io/badge/MongoDB-0B0C14?style=for-the-badge&logo=mongodb&logoColor=47A248) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0C14?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![SQLite](https://img.shields.io/badge/SQLite-0B0C14?style=for-the-badge&logo=sqlite&logoColor=38BDF8) ![Neo4j](https://img.shields.io/badge/Neo4j-0B0C14?style=for-the-badge&logo=neo4j&logoColor=008CC1)
-
-</div>
-
-| # | Skill technique | Special move |
-|:--:|:--|:--|
-| 32 | `MongoDB` | Document-oriented application data |
-| 33 | `PostgreSQL` | Production relational data |
-| 34 | `SQLite` | Embedded and local-first storage |
-| 35 | `Neo4j` | Relationship and graph data |
-
----
-
-### 🛠️ Forge arc — infrastructure and cloud
-
-<div align="center">
-
-![Docker](https://img.shields.io/badge/Docker-0B0C14?style=for-the-badge&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-0B0C14?style=for-the-badge&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-0B0C14?style=for-the-badge&logo=git&logoColor=F05032) ![Git LFS](https://img.shields.io/badge/Git_LFS-0B0C14?style=for-the-badge&logo=gitlfs&logoColor=F64935) ![Bash](https://img.shields.io/badge/Bash-0B0C14?style=for-the-badge&logo=gnubash&logoColor=4EAA25) ![AWS](https://img.shields.io/badge/AWS-0B0C14?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-0B0C14?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
-
-</div>
-
-| # | Skill technique | Special move |
-|:--:|:--|:--|
-| 36 | `Docker` | Reproducible development environments |
-| 37 | `Linux` | AI workloads and server systems |
-| 38 | `Git` | Version control and collaboration |
-| 39 | `Git LFS` | Large model and asset versioning |
-| 40 | `Bash` | Command-line automation |
-| 41 | `AWS` | Cloud infrastructure and deployment |
-| 42 | `Google Cloud` | Cloud platform experimentation |
-
----
-
-### 🔋 Edge power-up — hardware AI
-
-<div align="center">
-
-![Ryzen AI](https://img.shields.io/badge/Ryzen_AI-0B0C14?style=for-the-badge&logo=amd&logoColor=ED1C24) ![NPU](https://img.shields.io/badge/NPU-0B0C14?style=for-the-badge&logoColor=38BDF8) ![ONNX](https://img.shields.io/badge/ONNX-0B0C14?style=for-the-badge&logo=onnx&logoColor=005CED)
-
-</div>
-
-| # | Skill technique | Special move |
-|:--:|:--|:--|
-| 43 | `Ryzen AI` | On-device AI acceleration |
-| 44 | `NPU` | Neural processing at the edge |
-| 45 | `ONNX` | Portable model formats |
-
----
-
-### 🧪 Trial arc — quality
-
-<div align="center">
-
-![Cucumber](https://img.shields.io/badge/Cucumber-0B0C14?style=for-the-badge&logo=cucumber&logoColor=23D96C)
-
-</div>
-
-| # | Skill technique | Special move |
-|:--:|:--|:--|
-| 46 | `Cucumber` | Behavior-driven acceptance testing |
-
----
-
-### 🧭 Current training quests
-
-| Quest | Direction |
-|:--|:--|
-| `LLM fine-tuning` | Better compact models |
-| `Quantization` | Smaller, faster local inference |
-| `GGUF` | Practical model packaging |
-| `RAG pipelines` | Useful, grounded assistants |
-| `Linux for AI` | Reliable local workloads |
-
----
-
-## 05 — The scoreboard
+## 04 — Scoreboard
 
 <div align="center">
 
@@ -278,39 +202,15 @@ A fine-tuned **TinyLlama** for **Tamil + English** instructions, built so useful
 
 ---
 
-## 06 — The mission
+## 05 — Collaboration & Connect
 
-I'm looking to collaborate on:
-
-- **Open-source AI** and developer tooling
-- **NLP for Indian languages** — Tamil first
-- **Local-first inference** — RAG, Ollama, llama.cpp, TinyLlama
-- **3D & animated interfaces** that make capable models feel simple
-
-**Currently leveling up:** LLM fine-tuning and quantization, GGUF packaging, Hugging Face and Git LFS releases, RAG pipelines, and Linux for AI workloads.
-
----
-
-## 07 — Off the clock
-
-- Tiny models, big ideas.
-- If it can run on a laptop, I want to benchmark it.
-- AI should be accessible to everyone, not just people with a cluster.
-- Always up for a conversation about code optimization, 3D web motion, and deployment hacks.
-
----
-
-## Epilogue — Connect
+Open to collaborating on **open-source AI tooling**, **Tamil & Indian-language NLP**, **local-first inference** (`Ollama`, `llama.cpp`, `RAG`), and **interactive 3D web interfaces**.
 
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-jayasimmamomdad@gmail.com-0B0C14?style=for-the-badge&logo=gmail&logoColor=FF2A4B)](mailto:jayasimmamomdad@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jayasimma_D-0B0C14?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/jayasimma-d-4057ab27b/) [![GitHub](https://img.shields.io/badge/GitHub-JAYASIMMA-FF2A4B?style=for-the-badge&logo=github&logoColor=0B0C14)](https://github.com/JAYASIMMA)
 
-</div>
-
----
-
-<div align="center">
+<br/>
 
 ![To be continued — build local, think global](assets/footer-banner.svg)
 

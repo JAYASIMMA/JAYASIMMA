@@ -283,6 +283,14 @@ I'm looking to **collaborate** on:
 
 A full-stack project showcase wrapped in an ink-and-paper shonen-manga theme. The React client pairs a typed Express API with a cel-shaded React Three Fiber mecha, Framer Motion route transitions, live search, technology filters, and fully local SVG artwork.
 
+<div align="center">
+
+![Codefolio's cel-shaded mecha turning toward the cursor — animated preview](https://github.com/JAYASIMMA/codefolio/raw/main/docs/agent-demo.gif)
+
+*The live 3D hero: cursor-reactive parallax, a blinking visor, and scarf ribbons moving independently.*
+
+</div>
+
 **Highlights:**
 - **3D hero agent** — primitive-built mecha with `MeshToonMaterial`, inverted-hull outlines, a blinking visor, and individually animated scarf ribbons
 - **Motion system** — route transitions, a shared-layout filter highlight, grid layout animations, cursor-reactive card tilt, and reduced-motion support throughout

@@ -35,13 +35,37 @@
       .shadow-pulse {
         animation: shadowPulse 3.6s ease-in-out infinite;
       }
+      @keyframes spin3D360 {
+        0% { transform: perspective(360px) rotateY(0deg); }
+        100% { transform: perspective(360px) rotateY(360deg); }
+      }
+      .orb-cell {
+        cursor: pointer;
+      }
+      .orb-rotator {
+        transform-origin: 0px 0px;
+        animation: spin3D360 7.5s linear infinite;
+      }
+      .orb-cell:hover .orb-rotator {
+        animation-duration: 1.6s !important;
+      }
+      .orb-cell:active .orb-rotator {
+        animation-duration: 0.65s !important;
+      }
+      .orb-cell:hover .orb-spin {
+        animation-duration: 1.6s !important;
+      }
+      .orb-cell:hover .orb-meridian {
+        animation-duration: 1.1s !important;
+      }
     </style>
   </defs>
-  <g transform="translate(98, 68)">
+  <g class="orb-cell" transform="translate(98, 68)">
     <!-- Floor 3D shadow -->
     <ellipse cx="0" cy="52" rx="34" ry="8" fill="#020307" opacity="0.88" class="shadow-pulse" style="animation-delay: 0.0s;"/>
     <!-- Floating big 3D rotatable sphere -->
     <g class="orb-float" style="animation-delay: 0.0s;">
+      <g class="orb-rotator" style="animation-delay: 0.0s;">
       <!-- Outer rotating 3D orbital rings -->
       <g class="orb-spin" style="animation-duration: 7.0s;">
         <ellipse cx="0" cy="0" rx="52" ry="18" fill="none" stroke="#23D96C" stroke-width="1.6" stroke-dasharray="16 8 4 8" opacity="0.78" transform="rotate(-22)"/>
@@ -59,6 +83,7 @@
       <!-- Centered scaled-up vector tech logo -->
       <g transform="translate(-25.8, -25.8) scale(2.15)">
         <path d="M12 3C7 3 3.5 7 3.5 12C3.5 17 7 21 12 21C16 21 19 18.5 20.2 15H14V12H20.5C20.5 7 17 3 12 3Z" fill="#23D96C"/><circle cx="9.5" cy="9.5" r="1.2" fill="#0B0C14"/><circle cx="9.5" cy="14.5" r="1.2" fill="#0B0C14"/>
+      </g>
       </g>
     </g>
     <!-- Label -->

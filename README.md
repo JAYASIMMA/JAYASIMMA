@@ -98,31 +98,31 @@ A fine-tuned **TinyLlama** model for **Tamil + English** instruction following, 
 <td width="50%" valign="top">
 
 #### 🗡️ Languages
-![C](https://img.shields.io/badge/C-0B0C14?style=flat-square&logo=c&logoColor=A8B9CC) ![Python](https://img.shields.io/badge/Python-0B0C14?style=flat-square&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/Java-0B0C14?style=flat-square&logo=openjdk&logoColor=ED8B00) ![JavaScript](https://img.shields.io/badge/JavaScript-0B0C14?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Go](https://img.shields.io/badge/Go-0B0C14?style=flat-square&logo=go&logoColor=00ADD8) ![Rust](https://img.shields.io/badge/Rust-0B0C14?style=flat-square&logo=rust&logoColor=FF2A4B) ![Dart](https://img.shields.io/badge/Dart-0B0C14?style=flat-square&logo=dart&logoColor=0175C2) ![SQL](https://img.shields.io/badge/SQL-0B0C14?style=flat-square&logo=postgresql&logoColor=38BDF8)
+![Languages 3D Skill Icons](assets/skills-languages.svg)
 
 #### 🎴 Frontend, 3D & Motion
-![React](https://img.shields.io/badge/React-0B0C14?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-0B0C14?style=flat-square&logo=typescript&logoColor=3178C6) ![Vite](https://img.shields.io/badge/Vite-0B0C14?style=flat-square&logo=vite&logoColor=646CFF) ![HTML5](https://img.shields.io/badge/HTML5-0B0C14?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0B0C14?style=flat-square&logo=css3&logoColor=1572B6) ![Flutter](https://img.shields.io/badge/Flutter-0B0C14?style=flat-square&logo=flutter&logoColor=02569B) ![Streamlit](https://img.shields.io/badge/Streamlit-0B0C14?style=flat-square&logo=streamlit&logoColor=FF4B4B) ![Three.js](https://img.shields.io/badge/Three.js-0B0C14?style=flat-square&logo=threedotjs&logoColor=FF2A4B) ![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-0B0C14?style=flat-square&logo=react&logoColor=38BDF8) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0B0C14?style=flat-square&logo=framer&logoColor=F8FAFC)
+![Frontend, 3D & Motion 3D Skill Icons](assets/skills-frontend.svg)
 
 #### 🏯 Backend & APIs
-![Node.js](https://img.shields.io/badge/Node.js-0B0C14?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-0B0C14?style=flat-square&logo=express&logoColor=F8FAFC) ![Prisma](https://img.shields.io/badge/Prisma-0B0C14?style=flat-square&logo=prisma&logoColor=38BDF8)
+![Backend & APIs 3D Skill Icons](assets/skills-backend.svg)
 
 #### 🧪 Quality & Testing
-![Cucumber](https://img.shields.io/badge/Cucumber-0B0C14?style=flat-square&logo=cucumber&logoColor=23D96C)
+![Quality & Testing 3D Skill Icons](assets/skills-testing.svg)
 
 </td>
 <td width="50%" valign="top">
 
 #### 🧠 AI, Models & Local LLMs
-![PyTorch](https://img.shields.io/badge/PyTorch-0B0C14?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![TensorFlow](https://img.shields.io/badge/TensorFlow-0B0C14?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-0B0C14?style=flat-square&logo=huggingface&logoColor=FFD21E) ![LangChain](https://img.shields.io/badge/LangChain-0B0C14?style=flat-square&logo=langchain&logoColor=38BDF8) ![Ollama](https://img.shields.io/badge/Ollama-0B0C14?style=flat-square&logo=ollama&logoColor=F8FAFC) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-0B0C14?style=flat-square&logo=onnx&logoColor=005CED) ![llama.cpp](https://img.shields.io/badge/llama.cpp-0B0C14?style=flat-square&logo=cplusplus&logoColor=FF2A4B) ![LM Studio](https://img.shields.io/badge/LM_Studio-0B0C14?style=flat-square&logoColor=38BDF8) ![RAG](https://img.shields.io/badge/RAG-0B0C14?style=flat-square&logoColor=FF2A4B) ![TinyLlama](https://img.shields.io/badge/TinyLlama-0B0C14?style=flat-square&logoColor=FF2A4B)
+![AI, Models & Local LLMs 3D Skill Icons](assets/skills-ai.svg)
 
 #### 🧿 Data & Graph Storage
-![MongoDB](https://img.shields.io/badge/MongoDB-0B0C14?style=flat-square&logo=mongodb&logoColor=47A248) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0C14?style=flat-square&logo=postgresql&logoColor=4169E1) ![SQLite](https://img.shields.io/badge/SQLite-0B0C14?style=flat-square&logo=sqlite&logoColor=38BDF8) ![Neo4j](https://img.shields.io/badge/Neo4j-0B0C14?style=flat-square&logo=neo4j&logoColor=008CC1)
+![Data & Graph Storage 3D Skill Icons](assets/skills-data.svg)
 
 #### 🛠️ Infrastructure & Cloud
-![Docker](https://img.shields.io/badge/Docker-0B0C14?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-0B0C14?style=flat-square&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-0B0C14?style=flat-square&logo=git&logoColor=F05032) ![Git LFS](https://img.shields.io/badge/Git_LFS-0B0C14?style=flat-square&logo=gitlfs&logoColor=F64935) ![Bash](https://img.shields.io/badge/Bash-0B0C14?style=flat-square&logo=gnubash&logoColor=4EAA25) ![AWS](https://img.shields.io/badge/AWS-0B0C14?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-0B0C14?style=flat-square&logo=googlecloud&logoColor=4285F4)
+![Infrastructure & Cloud 3D Skill Icons](assets/skills-infra.svg)
 
 #### 🔋 Edge Hardware AI
-![Ryzen AI](https://img.shields.io/badge/Ryzen_AI-0B0C14?style=flat-square&logo=amd&logoColor=ED1C24) ![NPU](https://img.shields.io/badge/NPU-0B0C14?style=flat-square&logoColor=38BDF8) ![ONNX](https://img.shields.io/badge/ONNX-0B0C14?style=flat-square&logo=onnx&logoColor=005CED)
+![Edge Hardware AI 3D Skill Icons](assets/skills-edge.svg)
 
 </td>
 </tr>

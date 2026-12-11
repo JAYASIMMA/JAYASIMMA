@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548 276" width="548" height="276" role="img" aria-label="Frontend, 3D &amp; Motion 3D animated logos">
+  <defs>
+    <linearGradient id="tile-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191e34"/>
+      <stop offset="100%" stop-color="#0b0d17"/>
+    </linearGradient>
+    <style>
+      @keyframes float3D {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes pulseLogo {
+        0%, 100% { transform: scale(0.96); opacity: 0.88; }
+        50% { transform: scale(1.06); opacity: 1; }
+      }
+      .tile-float {
+        animation: float3D 3.4s ease-in-out infinite;
+      }
+      .logo-pulse {
+        transform-origin: 12px 12px;
+        animation: pulseLogo 2.8s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+  <g transform="translate(8, 10)">
+    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#61DAFB" stroke-opacity="0.35" stroke-width="1"/>
+    <g class="tile-float" style="animation-delay: 0.0s;">
+      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
+      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#61DAFB" stroke-opacity="0.72" stroke-width="1.4"/>
+      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- 3D animated logo socket -->
+      <g transform="translate(9, 8)">
+        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
+        <rect x="0" y="0" width="32" height="32" rx="8" fill="#61DAFB" fill-opacity="0.14" stroke="#61DAFB" stroke-width="1.3"/>
+        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 0.0s;"><circle cx="12" cy="12" r="2.1" fill="#61DAFB"/><ellipse cx="12" cy="12" rx="9" ry="3.6" fill="none" stroke="#61DAFB" stroke-width="1.4"/><ellipse cx="12" cy="12" rx="9" ry="3.6" fill="none" stroke="#61DAFB" stroke-width="1.4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" fill="none" stroke="#61DAFB" stroke-width="1.4" transform="rotate(120 12 12)"/></g></g>
+      </g>
+      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">React</text>
+    </g>
+  </g>
+  <g transform="translate(190, 10)">
+    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#3178C6" stroke-opacity="0.35" stroke-width="1"/>
+    <g class="tile-float" style="animation-delay: 0.35s;">
+      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
+      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#3178C6" stroke-opacity="0.72" stroke-width="1.4"/>
+      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- 3D animated logo socket -->
+      <g transform="translate(9, 8)">
+        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
+        <rect x="0" y="0" width="32" height="32" rx="8" fill="#3178C6" fill-opacity="0.14" stroke="#3178C6" stroke-width="1.3"/>
+        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 0.35s;"><rect x="3" y="3" width="18" height="18" rx="3" fill="#3178C6"/><text x="12.5" y="17.5" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10.5" font-weight="900">TS</text></g></g>
+      </g>
+      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">TypeScript</text>
+    </g>
+  </g>
+  <g transform="translate(372, 10)">
+    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#646CFF" stroke-opacity="0.35" stroke-width="1"/>
+    <g class="tile-float" style="animation-delay: 0.7s;">
+      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
+      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#646CFF" stroke-opacity="0.72" stroke-width="1.4"/>
+      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- 3D animated logo socket -->
+      <g transform="translate(9, 8)">
+        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
+        <rect x="0" y="0" width="32" height="32" rx="8" fill="#646CFF" fill-opacity="0.14" stroke="#646CFF" stroke-width="1.3"/>
+        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 0.7s;"><polygon points="4,5 12,20 20,5 13.5,6.5 12,3 10.5,6.5" fill="#646CFF"/><polygon points="12,3 15.5,4 12.5,10 15,10 10.5,17 11.5,11.5 9.5,11.5" fill="#FFD62E"/></g></g>
+      </g>
+      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">Vite</text>
+    </g>
+  </g>
+  <g transform="translate(8, 76)">
+    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#E34F26" stroke-opacity="0.35" stroke-width="1"/>
+    <g class="tile-float" style="animation-delay: 1.05s;">
+      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
+      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#E34F26" stroke-opacity="0.72" stroke-width="1.4"/>
+      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- 3D animated logo socket -->
+      <g transform="translate(9, 8)">
+        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
+        <rect x="0" y="0" width="32" height="32" rx="8" fill="#E34F26" fill-opacity="0.14" stroke="#E34F26" stroke-width="1.3"/>
+        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 1.05s;"><polygon points="4,3 20,3 18.5,18.5 12,21 5.5,18.5" fill="#E34F26"/><path d="M16 7H8L8.4 11H15.5L15 15.5L12 16.5L9 15.5L8.8 13.5" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+      </g>
+      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">HTML5</text>
+    </g>
+  </g>
+  <g transform="translate(190, 76)">
+    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#1572B6" stroke-opacity="0.35" stroke-width="1"/>
+    <g class="tile-float" style="animation-delay: 1.4s;">
+      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
+      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#1572B6" stroke-opacity="0.72" stroke-width="1.4"/>
+      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- 3D animated logo socket -->
+      <g transform="translate(9, 8)">
+        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
+        <rect x="0" y="0" width="32" height="32" rx="8" fill="#1572B6" fill-opacity="0.14" stroke="#1572B6" stroke-width="1.3"/>
+        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 1.4s;"><polygon points="4,3 20,3 18.5,18.5 12,21 5.5,18.5" fill="#1572B6"/><path d="M8 7H16L15.4 11H9.5M15.4 11L15 15.5L12 16.5L9 15.5L8.8 13.5" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+      </g>
+      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">CSS3</text>
+    </g>
+  </g>
+  <g transform="translate(372, 76)">
+    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#02569B" stroke-opacity="0.35" stroke-width="1"/>
+    <g class="tile-float" style="animation-delay: 1.75s;">
+      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
+      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#02569B" stroke-opacity="0.72" stroke-width="1.4"/>
+      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- 3D animated logo socket -->
+      <g transform="translate(9, 8)">
+        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
+        <rect x="0" y="0" width="32" height="32" rx="8" fill="#02569B" fill-opacity="0.14" stroke="#02569B" stroke-width="1.3"/>
+        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 1.75s;"><polygon points="13,3 5,11 7.5,13.5 18,3" fill="#54C5F8"/><polygon points="13,11 8.5,15.5 13,20 18,20 13.5,15.5 18,11" fill="#01579B"/><polygon points="8.5,15.5 11,13 13.5,15.5 11,18" fill="#29B6F6"/></g></g>
+      </g>
+      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">Flutter</text>
+    </g>
+  </g>
+  <g transform="translate(8, 142)">
+    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#FF4B4B" stroke-opacity="0.35" stroke-width="1"/>
+    <g class="tile-float" style="animation-delay: 0.0s;">
+      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
+      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#FF4B4B" stroke-opacity="0.72" stroke-width="1.4"/>
+      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- 3D animated logo socket -->
+      <g transform="translate(9, 8)">
+        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
+        <rect x="0" y="0" width="32" height="32" rx="8" fill="#FF4B4B" fill-opacity="0.14" stroke="#FF4B4B" stroke-width="1.3"/>
+        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 0.0s;"><path d="M12 5L19 10L16 17H8L5 10L12 5Z" fill="#FF4B4B"/><path d="M12 5L16 17H8L12 5Z" fill="#FF8A8A" opacity="0.65"/></g></g>
+      </g>
+      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">Streamlit</text>
+    </g>
+  </g>
+  <g transform="translate(190, 142)">
+    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#FF2A4B" stroke-opacity="0.35" stroke-width="1"/>
+    <g class="tile-float" style="animation-delay: 0.35s;">
+      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
+      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#FF2A4B" stroke-opacity="0.72" stroke-width="1.4"/>
+      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- 3D animated logo socket -->
+      <g transform="translate(9, 8)">
+        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
+        <rect x="0" y="0" width="32" height="32" rx="8" fill="#FF2A4B" fill-opacity="0.14" stroke="#FF2A4B" stroke-width="1.3"/>
+        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 0.35s;"><polygon points="12,3 21,19 3,19" fill="none" stroke="#FF2A4B" stroke-width="2" stroke-linejoin="round"/><polygon points="12,9 16.5,17 7.5,17" fill="none" stroke="#F8FAFC" stroke-width="1.5" stroke-linejoin="round"/><line x1="12" y1="3" x2="12" y2="9" stroke="#38BDF8" stroke-width="1.4"/></g></g>
+      </g>
+      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">Three.js</text>
+    </g>
+  </g>
+  <g transform="translate(372, 142)">
+    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+    <g class="tile-float" style="animation-delay: 0.7s;">
+      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
+      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#38BDF8" stroke-opacity="0.72" stroke-width="1.4"/>
+      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- 3D animated logo socket -->
+      <g transform="translate(9, 8)">
+        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
+        <rect x="0" y="0" width="32" height="32" rx="8" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-width="1.3"/>
+        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 0.7s;"><circle cx="12" cy="12" r="2" fill="#38BDF8"/><polygon points="12,4 19,16 5,16" fill="none" stroke="#FF2A4B" stroke-width="1.5" stroke-linejoin="round"/><ellipse cx="12" cy="12" rx="9" ry="3.5" fill="none" stroke="#38BDF8" stroke-width="1.3" transform="rotate(-30 12 12)"/></g></g>
+      </g>
+      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.2">React Three Fiber</text>
+    </g>
+  </g>
+  <g transform="translate(8, 208)">
+    <rect x="4" y="6" width="164" height="48" rx="10" fill="#040509" stroke="#F472B6" stroke-opacity="0.35" stroke-width="1"/>
+    <g class="tile-float" style="animation-delay: 1.05s;">
+      <rect x="1.5" y="2.5" width="164" height="48" rx="10" fill="#121628"/>
+      <rect x="0" y="0" width="164" height="48" rx="10" fill="url(#tile-bg)" stroke="#F472B6" stroke-opacity="0.72" stroke-width="1.4"/>
+      <path d="M10 1.2 H154" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- 3D animated logo socket -->
+      <g transform="translate(9, 8)">
+        <rect x="2" y="3" width="32" height="32" rx="8" fill="#05060b"/>
+        <rect x="0" y="0" width="32" height="32" rx="8" fill="#F472B6" fill-opacity="0.14" stroke="#F472B6" stroke-width="1.3"/>
+        <g transform="translate(4, 4)"><g class="logo-pulse" style="animation-delay: 1.05s;"><polygon points="5,4 19,4 19,10 12,10 19,17 19,20 12,20 5,13 5,10 12,10" fill="#F472B6"/></g></g>
+      </g>
+      <text x="49" y="29" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">Framer Motion</text>
+    </g>
+  </g>
+</svg>
